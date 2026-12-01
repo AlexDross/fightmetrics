@@ -1,5 +1,5 @@
 // ─── ELO RATINGS ──────────────────────────────────────────────────────────────
-// Computed from 8,856 UFC fights (full history through Nov 2026)
+// Computed from 8,856 UFC fights (full history through Dec 2026)
 // K-factor weighted by finish method and round; early-fighter K inflated
 // Format: { fighterName: { elo, peak, n } }
 // elo = current rating · peak = highest ever · n = UFC fights processed
