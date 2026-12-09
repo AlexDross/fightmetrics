@@ -17,9 +17,9 @@
 // measured coverage is the freshness signal there instead.
 
 export const SOURCE_MANIFEST = {
-  "manifestGeneratedAt": "2026-12-08T03:23:57Z",
+  "manifestGeneratedAt": "2026-12-09T03:24:36Z",
   "generatorScript": "generate_source_manifest.py",
-  "lastGenerationScope": "full",
+  "lastGenerationScope": "rankings",
   "methodologyRef": "research/source_integrity_audit.md",
   "modules": {
     "fightHistory": {
@@ -116,9 +116,9 @@ export const SOURCE_MANIFEST = {
       "feedsV2": false,
       "inProductionBundle": true,
       "note": "Current official rankings feed fighter-profile/UI rank badges only. Runtime artifact: this is the only rankings file in the production dependency graph. Historical series live in the separate rankingsHistory module below.",
-      "generatedAt": "2026-11-25T01:59:36Z",
-      "maxObservedEventDate": "2026-11-24",
-      "contentHash": "6c03c60b23c4b65fb0c70299ec0d52fad55b8c3b674dec2e1027e289c0c53c86",
+      "generatedAt": "2026-12-09T03:24:35Z",
+      "maxObservedEventDate": "2026-12-08",
+      "contentHash": "5bbb569fc98b8d97f66caa31cd7c8f8c26041c3377e6cfebff9d30c61ee3d744",
       "officialSnapshots": [
         "2026-08-01-meta.json",
         "2026-08-04-media.json",
@@ -135,9 +135,11 @@ export const SOURCE_MANIFEST = {
         "2026-11-14-meta.json",
         "2026-11-17-media.json",
         "2026-11-21-meta.json",
-        "2026-11-24-media.json"
+        "2026-11-24-media.json",
+        "2026-12-05-meta.json",
+        "2026-12-08-media.json"
       ],
-      "generatorVersion": "scripts/update_rankings.py @ b35ac918cf6b0bb8417050e5b3ec3a014df30b63",
+      "generatorVersion": "scripts/update_rankings.py @ 3eb1de41d7bdb7c513776568cec6c9117f798d14",
       "verificationMethod": "Read directly from the generated artifacts and the committed history cache, all produced by scripts/update_rankings.py and regenerating byte-identically from the same inputs. upstreamContentSha256 is the SHA-256 of the Kaggle CSV the cache was built from. No git commit date, file mtime, or header comment is consulted, and a missing artifact, cache or snapshot set is a hard failure rather than a silent fallback."
     },
     "rankingsHistory": {
@@ -145,14 +147,14 @@ export const SOURCE_MANIFEST = {
       "feedsV2": false,
       "inProductionBundle": false,
       "note": "Historical divisional rankings. RESEARCH ARTIFACT: no runtime consumer and no model consumer -- neither the deprecated v1 engine nor the frozen 16-feature MODEL_V2. Kept out of the browser bundle; enforced by src/domain/rankings/__tests__/boundary.test.js (import graph) and scripts/verify-bundle.mjs (emitted assets).",
-      "generatedAt": "2026-11-25T01:59:36Z",
-      "maxObservedEventDate": "2026-11-24",
-      "contentHash": "430515916ca7503b229a928320c589f9b4aa157f85dd282fb11130f674767018",
+      "generatedAt": "2026-12-09T03:24:35Z",
+      "maxObservedEventDate": "2026-12-08",
+      "contentHash": "4fc98143c8863e961377a31eafbe2828bb8293543192a555696ec25c91fd5ad2",
       "historyCacheSha256": "4f245240e2b53ee088d82f861aa0a718aef9f62bf15d62eb434d4628b3b6b3ad",
       "upstreamContentSha256": "2d27b34e64372520e9170cc30f1d1c59e795d046b6726de89db95b9535db9858",
       "upstreamVersion": 49,
       "historyUsedThrough": "2026-06-18",
-      "generatorVersion": "scripts/update_rankings.py @ b35ac918cf6b0bb8417050e5b3ec3a014df30b63",
+      "generatorVersion": "scripts/update_rankings.py @ 3eb1de41d7bdb7c513776568cec6c9117f798d14",
       "verificationMethod": "Read directly from the generated artifacts and the committed history cache, all produced by scripts/update_rankings.py and regenerating byte-identically from the same inputs. upstreamContentSha256 is the SHA-256 of the Kaggle CSV the cache was built from. No git commit date, file mtime, or header comment is consulted, and a missing artifact, cache or snapshot set is a hard failure rather than a silent fallback."
     }
   }
