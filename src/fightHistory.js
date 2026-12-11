@@ -1,4 +1,2621 @@
 export const FIGHT_HISTORY = {
+  "Israel Adesanya": [
+    {
+      "dt": "2026-12-05",
+      "op": "Roman Kopylov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-03-28",
+      "op": "Joe Pyfer",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:18",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Pyfer"
+    },
+    {
+      "dt": "2025-02-01",
+      "op": "Nassourdine Imavov",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "0:30",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Imavov"
+    },
+    {
+      "dt": "2024-08-17",
+      "op": "Dricus Du Plessis",
+      "re": "L",
+      "me": "Submission",
+      "rn": 4,
+      "ti": "3:38",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 305: Du Plessis vs. Adesanya"
+    },
+    {
+      "dt": "2023-09-09",
+      "op": "Sean Strickland",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 293: Adesanya vs. Strickland"
+    },
+    {
+      "dt": "2023-04-08",
+      "op": "Alex Pereira",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:21",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 287: Pereira vs. Adesanya 2"
+    },
+    {
+      "dt": "2022-11-12",
+      "op": "Alex Pereira",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 5,
+      "ti": "2:01",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 281: Adesanya vs. Pereira"
+    },
+    {
+      "dt": "2022-07-02",
+      "op": "Jared Cannonier",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 276: Adesanya vs. Cannonier"
+    },
+    {
+      "dt": "2022-02-12",
+      "op": "Robert Whittaker",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 271: Adesanya vs. Whittaker 2"
+    },
+    {
+      "dt": "2021-06-12",
+      "op": "Marvin Vettori",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 263: Adesanya vs. Vettori 2"
+    },
+    {
+      "dt": "2021-03-06",
+      "op": "Jan Blachowicz",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 259: Blachowicz vs. Adesanya"
+    },
+    {
+      "dt": "2020-09-26",
+      "op": "Paulo Costa",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:59",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 253: Adesanya vs. Costa"
+    },
+    {
+      "dt": "2020-03-07",
+      "op": "Yoel Romero",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 248: Adesanya vs. Romero"
+    },
+    {
+      "dt": "2019-10-05",
+      "op": "Robert Whittaker",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:33",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 243: Whittaker vs. Adesanya"
+    },
+    {
+      "dt": "2019-04-13",
+      "op": "Kelvin Gastelum",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 236: Holloway vs. Poirier 2"
+    },
+    {
+      "dt": "2019-02-09",
+      "op": "Anderson Silva",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 234: Adesanya vs. Silva"
+    },
+    {
+      "dt": "2018-11-03",
+      "op": "Derek Brunson",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:51",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 230: Cormier vs. Lewis"
+    },
+    {
+      "dt": "2018-07-06",
+      "op": "Brad Tavares",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "The Ultimate Fighter: Undefeated Finale"
+    },
+    {
+      "dt": "2018-04-14",
+      "op": "Marvin Vettori",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Poirier vs. Gaethje"
+    },
+    {
+      "dt": "2018-02-10",
+      "op": "Rob Wilkinson",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:37",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 221: Romero vs. Rockhold"
+    }
+  ],
+  "Roman Kopylov": [
+    {
+      "dt": "2026-12-05",
+      "op": "Israel Adesanya",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-10-03",
+      "op": "Ateba Gautier",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "3:12",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 332: Silva vs. Wang"
+    },
+    {
+      "dt": "2026-05-09",
+      "op": "Marco Tulio",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 328: Chimaev vs. Strickland"
+    },
+    {
+      "dt": "2025-11-15",
+      "op": "Gregory Rodrigues",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 322: Della Maddalena vs. Makhachev"
+    },
+    {
+      "dt": "2025-07-19",
+      "op": "Paulo Costa",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 318: Holloway vs. Poirier 3"
+    },
+    {
+      "dt": "2025-01-11",
+      "op": "Chris Curtis",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "4:59",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Dern vs. Ribas 2"
+    },
+    {
+      "dt": "2024-06-01",
+      "op": "Cesar Almeida",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 302: Makhachev vs. Poirier"
+    },
+    {
+      "dt": "2024-02-17",
+      "op": "Anthony Hernandez",
+      "re": "L",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "3:23",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 298: Volkanovski vs. Topuria"
+    },
+    {
+      "dt": "2023-09-16",
+      "op": "Josh Fremd",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:44",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "Noche UFC: Grasso vs. Shevchenko 2"
+    },
+    {
+      "dt": "2023-07-29",
+      "op": "Claudio Ribeiro",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "0:33",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 291: Poirier vs. Gaethje 2"
+    },
+    {
+      "dt": "2023-01-14",
+      "op": "Punahele Soriano",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:19",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Strickland vs. Imavov"
+    },
+    {
+      "dt": "2022-09-03",
+      "op": "Alessio Di Chirico",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "1:09",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Gane vs. Tuivasa"
+    },
+    {
+      "dt": "2021-10-30",
+      "op": "Albert Duraev",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 267: Blachowicz vs. Teixeira"
+    },
+    {
+      "dt": "2019-11-09",
+      "op": "Karl Roberson",
+      "re": "L",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "4:01",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Zabit vs. Kattar"
+    }
+  ],
+  "Ian Machado Garry": [
+    {
+      "dt": "2026-12-05",
+      "op": "Yaroslav Amosov",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 4,
+      "ti": "3:48",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-08-15",
+      "op": "Islam Makhachev",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 330: Makhachev vs. Machado Garry"
+    },
+    {
+      "dt": "2025-11-22",
+      "op": "Belal Muhammad",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Tsarukyan vs. Hooker"
+    },
+    {
+      "dt": "2025-04-26",
+      "op": "Carlos Prates",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Machado Garry vs. Prates"
+    },
+    {
+      "dt": "2024-12-07",
+      "op": "Shavkat Rakhmonov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 5,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 310: Pantoja vs. Asakura"
+    },
+    {
+      "dt": "2024-06-29",
+      "op": "Michael Page",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 303: Pereira vs. Prochazka 2"
+    },
+    {
+      "dt": "2024-02-17",
+      "op": "Geoff Neal",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 298: Volkanovski vs. Topuria"
+    },
+    {
+      "dt": "2023-08-19",
+      "op": "Neil Magny",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 292: Sterling vs. O'Malley"
+    },
+    {
+      "dt": "2023-05-13",
+      "op": "Daniel Rodriguez",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "2:57",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Rozenstruik vs. Almeida"
+    },
+    {
+      "dt": "2023-03-04",
+      "op": "Song Kenan",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "4:22",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 285: Jones vs. Gane"
+    },
+    {
+      "dt": "2022-07-02",
+      "op": "Gabe Green",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 276: Adesanya vs. Cannonier"
+    },
+    {
+      "dt": "2022-04-09",
+      "op": "Darian Weeks",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 273: Volkanovski vs. The Korean Zombie"
+    },
+    {
+      "dt": "2021-11-06",
+      "op": "Jordan Williams",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:59",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 268: Usman vs. Covington 2"
+    }
+  ],
+  "Yaroslav Amosov": [
+    {
+      "dt": "2026-12-05",
+      "op": "Ian Machado Garry",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 4,
+      "ti": "3:48",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-05-09",
+      "op": "Joel Alvarez",
+      "re": "W",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "1:13",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 328: Chimaev vs. Strickland"
+    },
+    {
+      "dt": "2025-12-13",
+      "op": "Neil Magny",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "3:14",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Royval vs. Kape"
+    }
+  ],
+  "Luke Riley": [
+    {
+      "dt": "2026-12-05",
+      "op": "Gabriel Santos",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-07-11",
+      "op": "Kai Kamaka III",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "3:03",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC 329: McGregor vs. Holloway 2"
+    },
+    {
+      "dt": "2026-03-21",
+      "op": "Michael Aswell Jr.",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Evloev vs. Murphy"
+    },
+    {
+      "dt": "2025-11-22",
+      "op": "Bogdan Grad",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "0:30",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Tsarukyan vs. Hooker"
+    }
+  ],
+  "Gabriel Santos": [
+    {
+      "dt": "2026-12-05",
+      "op": "Luke Riley",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2025-02-08",
+      "op": "Jack Jenkins",
+      "re": "W",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "2:06",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC 312: Du Plessis vs. Strickland 2"
+    },
+    {
+      "dt": "2024-09-07",
+      "op": "Yizha",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Burns vs. Brady"
+    },
+    {
+      "dt": "2023-06-24",
+      "op": "David Onama",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:13",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Topuria"
+    },
+    {
+      "dt": "2023-03-18",
+      "op": "Lerone Murphy",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC 286: Edwards vs. Usman 3"
+    }
+  ],
+  "Levan Chokheli": [
+    {
+      "dt": "2026-12-05",
+      "op": "Islam Dulatov",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-06-20",
+      "op": "Leon Shahbazyan",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:23",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Kape vs. Horiguchi"
+    }
+  ],
+  "Islam Dulatov": [
+    {
+      "dt": "2026-12-05",
+      "op": "Levan Chokheli",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2025-07-19",
+      "op": "Adam Fugitt",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:06",
+      "wc": "Welterweight",
+      "tb": false,
+      "ev": "UFC 318: Holloway vs. Poirier 3"
+    }
+  ],
+  "Mairon Santos": [
+    {
+      "dt": "2026-12-05",
+      "op": "Akbar Abdullaev",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "0:44",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2025-12-06",
+      "op": "Muhammad Naimov",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "0:21",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC 323: Dvalishvili vs. Yan 2"
+    },
+    {
+      "dt": "2025-05-17",
+      "op": "Sodiq Yusuff",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Burns vs. Morales"
+    },
+    {
+      "dt": "2025-03-08",
+      "op": "Francis Marshall",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC 313: Pereira vs. Ankalaev"
+    },
+    {
+      "dt": "2024-08-24",
+      "op": "Kaan Ofli",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "1:30",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Cannonier vs. Borralho"
+    }
+  ],
+  "Akbar Abdullaev": [
+    {
+      "dt": "2026-12-05",
+      "op": "Mairon Santos",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "0:44",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    }
+  ],
+  "Magomed Tuchalov": [
+    {
+      "dt": "2026-12-05",
+      "op": "Ion Cutelaba",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-07-25",
+      "op": "Brendson Ribeiro",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Ankalaev vs. Guskov"
+    }
+  ],
+  "Ion Cutelaba": [
+    {
+      "dt": "2026-12-05",
+      "op": "Magomed Tuchalov",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-06-20",
+      "op": "Navajo Stirling",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:23",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Kape vs. Horiguchi"
+    },
+    {
+      "dt": "2026-03-14",
+      "op": "Oumar Sy",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:24",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Vallejos"
+    },
+    {
+      "dt": "2025-05-10",
+      "op": "Modestas Bukauskas",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 315: Muhammad vs. Della Maddalena"
+    },
+    {
+      "dt": "2025-02-22",
+      "op": "Ibo Aslan",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "2:51",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Cejudo vs. Song"
+    },
+    {
+      "dt": "2024-09-28",
+      "op": "Ivan Erslan",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Moicano vs. Saint Denis"
+    },
+    {
+      "dt": "2024-03-09",
+      "op": "Philipe Lins",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 299: O'Malley vs. Vera 2"
+    },
+    {
+      "dt": "2023-04-15",
+      "op": "Tanner Boser",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "2:05",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Holloway vs. Allen"
+    },
+    {
+      "dt": "2022-11-19",
+      "op": "Kennedy Nzechukwu",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "1:02",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Nzechukwu vs. Cutelaba"
+    },
+    {
+      "dt": "2022-09-10",
+      "op": "Johnny Walker",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:37",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 279: Diaz vs. Ferguson"
+    },
+    {
+      "dt": "2022-05-14",
+      "op": "Ryan Spann",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "2:22",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Blachowicz vs. Rakic"
+    },
+    {
+      "dt": "2021-09-18",
+      "op": "Devin Clark",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Smith vs. Spann"
+    },
+    {
+      "dt": "2021-05-01",
+      "op": "Dustin Jacoby",
+      "re": "NC",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Reyes vs. Prochazka"
+    },
+    {
+      "dt": "2020-10-24",
+      "op": "Magomed Ankalaev",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:19",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 254: Khabib vs. Gaethje"
+    },
+    {
+      "dt": "2020-02-29",
+      "op": "Magomed Ankalaev",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:38",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Benavidez vs. Figueiredo"
+    },
+    {
+      "dt": "2019-09-28",
+      "op": "Khalil Rountree Jr.",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "2:35",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Hermansson vs. Cannonier"
+    },
+    {
+      "dt": "2019-04-27",
+      "op": "Glover Teixeira",
+      "re": "L",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "3:37",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Jacare vs. Hermansson"
+    },
+    {
+      "dt": "2018-07-28",
+      "op": "Gadzhimurad Antigulov",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:25",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Alvarez vs. Poirier 2"
+    },
+    {
+      "dt": "2017-06-10",
+      "op": "Henrique da Silva",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:22",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Lewis vs. Hunt"
+    },
+    {
+      "dt": "2016-12-03",
+      "op": "Jared Cannonier",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "The Ultimate Fighter: Tournament of Champions Finale"
+    },
+    {
+      "dt": "2016-10-01",
+      "op": "Jonathan Wilson",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Lineker vs. Dodson"
+    },
+    {
+      "dt": "2016-06-18",
+      "op": "Misha Cirkunov",
+      "re": "L",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "1:22",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: MacDonald vs Thompson"
+    }
+  ],
+  "Uran Satybaldiev": [
+    {
+      "dt": "2026-12-05",
+      "op": "Ivan Gnizditskiy",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:03",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2025-08-23",
+      "op": "Diyar Nurgozhay",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "2:45",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Walker vs. Zhang"
+    },
+    {
+      "dt": "2025-04-05",
+      "op": "Martin Buday",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Murphy"
+    }
+  ],
+  "Ivan Gnizditskiy": [
+    {
+      "dt": "2026-12-05",
+      "op": "Uran Satybaldiev",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:03",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    }
+  ],
+  "Abdul Hussein": [
+    {
+      "dt": "2026-12-05",
+      "op": "Hecher Sosa",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-07-25",
+      "op": "Cody Gibson",
+      "re": "W",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "3:07",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Ankalaev vs. Guskov"
+    }
+  ],
+  "Hecher Sosa": [
+    {
+      "dt": "2026-12-05",
+      "op": "Abdul Hussein",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-03-14",
+      "op": "Luan Lacerda",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Vallejos"
+    }
+  ],
+  "Mateusz Rebecki": [
+    {
+      "dt": "2026-12-05",
+      "op": "Elves Brener",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:01",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-08-01",
+      "op": "Kyle Prepolec",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:41",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Medic vs. Rodriguez"
+    },
+    {
+      "dt": "2026-05-09",
+      "op": "Grant Dawson",
+      "re": "L",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "4:42",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC 328: Chimaev vs. Strickland"
+    },
+    {
+      "dt": "2025-10-25",
+      "op": "Ludovit Klein",
+      "re": "L",
+      "me": "Decision - Majority",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC 321: Aspinall vs. Gane"
+    },
+    {
+      "dt": "2025-08-02",
+      "op": "Chris Duncan",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Taira vs. Park"
+    },
+    {
+      "dt": "2024-10-26",
+      "op": "Myktybek Orolbai",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Catch Weight",
+      "tb": false,
+      "ev": "UFC 308: Topuria vs. Holloway"
+    },
+    {
+      "dt": "2024-05-11",
+      "op": "Diego Ferreira",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "4:51",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Lewis vs. Nascimento"
+    },
+    {
+      "dt": "2023-11-11",
+      "op": "Roosevelt Roberts",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "3:08",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC 295: Prochazka vs. Pereira"
+    },
+    {
+      "dt": "2023-06-24",
+      "op": "Loik Radzhabov",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "2:36",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Topuria"
+    },
+    {
+      "dt": "2023-01-14",
+      "op": "Nick Fiore",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Strickland vs. Imavov"
+    }
+  ],
+  "Elves Brener": [
+    {
+      "dt": "2026-12-05",
+      "op": "Mateusz Rebecki",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "4:01",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-09-26",
+      "op": "Josiah Harrell",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:14",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Rosas Jr. vs. Barcelos"
+    },
+    {
+      "dt": "2025-08-02",
+      "op": "Esteban Ribovics",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Taira vs. Park"
+    },
+    {
+      "dt": "2024-08-03",
+      "op": "Joel Alvarez",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "3:36",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Sandhagen vs. Nurmagomedov"
+    },
+    {
+      "dt": "2024-05-04",
+      "op": "Myktybek Orolbai",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC 301: Pantoja vs. Erceg"
+    },
+    {
+      "dt": "2023-11-04",
+      "op": "Kaynan Kruschewsky",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:01",
+      "wc": "Catch Weight",
+      "tb": false,
+      "ev": "UFC Fight Night: Almeida vs. Lewis"
+    },
+    {
+      "dt": "2023-07-01",
+      "op": "Guram Kutateladze",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "3:17",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Strickland vs. Magomedov"
+    },
+    {
+      "dt": "2023-02-11",
+      "op": "Zubaira Tukhugov",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Lightweight",
+      "tb": false,
+      "ev": "UFC 284: Makhachev vs. Volkanovski"
+    }
+  ],
+  "Modestino Rodrigues": [
+    {
+      "dt": "2026-12-05",
+      "op": "Matthieu Letho-Duclos",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    }
+  ],
+  "Matthieu Letho-Duclos": [
+    {
+      "dt": "2026-12-05",
+      "op": "Modestino Rodrigues",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    }
+  ],
+  "Bruno Silva": [
+    {
+      "dt": "2026-12-05",
+      "op": "Jafel Filho",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "3:23",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-06-06",
+      "op": "Edgar Chairez",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:13",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Muhammad vs. Bonfim"
+    },
+    {
+      "dt": "2026-03-14",
+      "op": "Charles Johnson",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Vallejos"
+    },
+    {
+      "dt": "2025-10-18",
+      "op": "HyunSung Park",
+      "re": "W",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "2:15",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: De Ridder vs. Allen"
+    },
+    {
+      "dt": "2025-06-07",
+      "op": "Joshua Van",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "4:01",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC 316: Dvalishvili vs. O'Malley 2"
+    },
+    {
+      "dt": "2025-05-10",
+      "op": "Marc-Andre Barriault",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:27",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 315: Muhammad vs. Della Maddalena"
+    },
+    {
+      "dt": "2024-12-14",
+      "op": "Manel Kape",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "1:57",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Covington vs. Buckley"
+    },
+    {
+      "dt": "2024-10-26",
+      "op": "Ismail Naurdiev",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 308: Topuria vs. Holloway"
+    },
+    {
+      "dt": "2024-07-20",
+      "op": "Cody Durden",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "2:58",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Lemos vs. Jandiroba"
+    },
+    {
+      "dt": "2024-03-30",
+      "op": "Chris Weidman",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "2:18",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Blanchfield vs. Fiorot"
+    },
+    {
+      "dt": "2023-10-21",
+      "op": "Shara Magomedov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 294: Makhachev vs. Volkanovski 2"
+    },
+    {
+      "dt": "2023-06-24",
+      "op": "Brendan Allen",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:39",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Emmett vs. Topuria"
+    },
+    {
+      "dt": "2023-04-22",
+      "op": "Brad Tavares",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "3:35",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Pavlovich vs. Blaydes"
+    },
+    {
+      "dt": "2023-03-11",
+      "op": "Tyson Nam",
+      "re": "W",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "1:23",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Yan vs. Dvalishvili"
+    },
+    {
+      "dt": "2022-08-13",
+      "op": "Gerald Meerschaert",
+      "re": "L",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "1:39",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Vera vs. Cruz"
+    },
+    {
+      "dt": "2022-03-12",
+      "op": "Alex Pereira",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Santos vs. Ankalaev"
+    },
+    {
+      "dt": "2021-12-11",
+      "op": "Jordan Wright",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:28",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 269: Oliveira vs. Poirier"
+    },
+    {
+      "dt": "2021-10-16",
+      "op": "Andrew Sanchez",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "2:35",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Ladd vs. Dumont"
+    },
+    {
+      "dt": "2021-06-19",
+      "op": "Wellington Turman",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:45",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Jung vs. Ige"
+    },
+    {
+      "dt": "2021-05-22",
+      "op": "Victor Rodriguez",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:00",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Font vs. Garbrandt"
+    },
+    {
+      "dt": "2021-03-20",
+      "op": "JP Buys",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "2:56",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Brunson vs. Holland"
+    },
+    {
+      "dt": "2020-10-10",
+      "op": "Tagir Ulanbekov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Moraes vs. Sandhagen"
+    },
+    {
+      "dt": "2020-03-14",
+      "op": "David Dvorak",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Lee vs. Oliveira"
+    },
+    {
+      "dt": "2019-10-05",
+      "op": "Khalid Taha",
+      "re": "NC",
+      "me": "Overturned",
+      "rn": 3,
+      "ti": "3:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC 243: Whittaker vs. Adesanya"
+    }
+  ],
+  "Jafel Filho": [
+    {
+      "dt": "2026-12-05",
+      "op": "Bruno Silva",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "3:23",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-04-25",
+      "op": "Cody Durden",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Sterling vs. Zalal"
+    },
+    {
+      "dt": "2025-10-11",
+      "op": "Clayton Carpenter",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:42",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Oliveira vs. Gamrot"
+    },
+    {
+      "dt": "2025-05-31",
+      "op": "Allan Nascimento",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Blanchfield vs. Barber"
+    },
+    {
+      "dt": "2024-03-16",
+      "op": "Ode Osbourne",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:27",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Tuivasa vs. Tybura"
+    },
+    {
+      "dt": "2023-07-22",
+      "op": "Daniel Barez",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "3:26",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Aspinall vs. Tybura"
+    },
+    {
+      "dt": "2023-03-18",
+      "op": "Muhammad Mokaev",
+      "re": "L",
+      "me": "Submission",
+      "rn": 3,
+      "ti": "4:32",
+      "wc": "Flyweight",
+      "tb": false,
+      "ev": "UFC 286: Edwards vs. Usman 3"
+    }
+  ],
+  "Pavel Andrusca": [
+    {
+      "dt": "2026-12-05",
+      "op": "Mahammadali Osmanli",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-09-05",
+      "op": "Nathaniel Wood",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Featherweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Hooker vs. Parnasse"
+    }
+  ],
+  "Mahammadali Osmanli": [
+    {
+      "dt": "2026-12-05",
+      "op": "Pavel Andrusca",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-09-26",
+      "op": "Ilimbek Akylbek",
+      "re": "L",
+      "me": "DQ",
+      "rn": 1,
+      "ti": "2:19",
+      "wc": "Bantamweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Rosas Jr. vs. Barcelos"
+    }
+  ],
+  "Marco Tulio": [
+    {
+      "dt": "2026-12-05",
+      "op": "JunYong Park",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-05-09",
+      "op": "Roman Kopylov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 328: Chimaev vs. Strickland"
+    },
+    {
+      "dt": "2025-11-08",
+      "op": "Christian Leroy Duncan",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:20",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Bonfim vs. Brown"
+    },
+    {
+      "dt": "2025-04-12",
+      "op": "Tresean Gore",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:16",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 314: Volkanovski vs. Lopes"
+    },
+    {
+      "dt": "2025-01-11",
+      "op": "Ihor Potieria",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "3:04",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Dern vs. Ribas 2"
+    }
+  ],
+  "JunYong Park": [
+    {
+      "dt": "2026-12-05",
+      "op": "Marco Tulio",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2025-10-25",
+      "op": "Ikram Aliskerov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 321: Aspinall vs. Gane"
+    },
+    {
+      "dt": "2025-06-21",
+      "op": "Ismail Naurdiev",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Hill vs. Rountree Jr."
+    },
+    {
+      "dt": "2024-10-12",
+      "op": "Brad Tavares",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Royval vs. Taira"
+    },
+    {
+      "dt": "2023-12-09",
+      "op": "Andre Muniz",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Song vs. Gutierrez"
+    },
+    {
+      "dt": "2023-07-15",
+      "op": "Albert Duraev",
+      "re": "W",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "4:45",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Holm vs. Bueno Silva"
+    },
+    {
+      "dt": "2023-02-04",
+      "op": "Denis Tiuliulin",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:05",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Lewis vs. Spivac"
+    },
+    {
+      "dt": "2022-10-29",
+      "op": "Joseph Holmes",
+      "re": "W",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "3:04",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Kattar vs. Allen"
+    },
+    {
+      "dt": "2022-05-21",
+      "op": "Eryk Anders",
+      "re": "W",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Holm vs. Vieira"
+    },
+    {
+      "dt": "2021-10-23",
+      "op": "Gregory Rodrigues",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 2,
+      "ti": "3:13",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Costa vs. Vettori"
+    },
+    {
+      "dt": "2021-05-08",
+      "op": "Tafon Nchukwi",
+      "re": "W",
+      "me": "Decision - Majority",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Rodriguez vs. Waterson"
+    },
+    {
+      "dt": "2020-10-17",
+      "op": "John Phillips",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Ortega vs. The Korean Zombie"
+    },
+    {
+      "dt": "2019-12-21",
+      "op": "Marc-Andre Barriault",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Edgar vs. The Korean Zombie"
+    },
+    {
+      "dt": "2019-08-31",
+      "op": "Anthony Hernandez",
+      "re": "L",
+      "me": "Submission",
+      "rn": 2,
+      "ti": "4:39",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Andrade vs. Zhang"
+    }
+  ],
+  "Anvarbek Daniyalbekov": [
+    {
+      "dt": "2026-12-05",
+      "op": "Robert Bryczek",
+      "re": "W",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    }
+  ],
+  "Robert Bryczek": [
+    {
+      "dt": "2026-12-05",
+      "op": "Anvarbek Daniyalbekov",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Adesanya vs. Kopylov"
+    },
+    {
+      "dt": "2026-09-26",
+      "op": "Rodolfo Vieira",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Rosas Jr. vs. Barcelos"
+    },
+    {
+      "dt": "2026-05-02",
+      "op": "Cam Rowston",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Della Maddalena vs. Prates"
+    },
+    {
+      "dt": "2025-09-06",
+      "op": "Brad Tavares",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "1:43",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Imavov vs. Borralho"
+    },
+    {
+      "dt": "2024-02-10",
+      "op": "Ihor Potieria",
+      "re": "L",
+      "me": "Decision - Unanimous",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC Fight Night: Hermansson vs. Pyfer"
+    }
+  ],
+  "Royce Gracie": [
+    {
+      "dt": "2006-05-27",
+      "op": "Matt Hughes",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:39",
+      "wc": "Catch Weight",
+      "tb": false,
+      "ev": "UFC 60: Hughes vs Gracie"
+    },
+    {
+      "dt": "1995-04-07",
+      "op": "Ken Shamrock",
+      "re": "NC",
+      "me": "Other",
+      "rn": 2,
+      "ti": "5:00",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 5: The Return of the Beast"
+    },
+    {
+      "dt": "1994-12-16",
+      "op": "Dan Severn",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "15:49",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 4: Revenge of the Warriors"
+    },
+    {
+      "dt": "1994-12-16",
+      "op": "Keith Hackney",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "5:32",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 4: Revenge of the Warriors"
+    },
+    {
+      "dt": "1994-12-16",
+      "op": "Ron van Clief",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "3:49",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 4: Revenge of the Warriors"
+    },
+    {
+      "dt": "1994-09-09",
+      "op": "Kimo Leopoldo",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:40",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 3: The American Dream"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Patrick Smith",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:17",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Remco Pardoel",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:31",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Jason DeLucia",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:07",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Minoki Ichihara",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "5:08",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Gerard Gordeau",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:44",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Ken Shamrock",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "0:57",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Art Jimmerson",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "2:18",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Gerard Gordeau": [
+    {
+      "dt": "1993-11-12",
+      "op": "Royce Gracie",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:44",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Kevin Rosier",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:59",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Teila Tuli",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:26",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Jason DeLucia": [
+    {
+      "dt": "1999-11-19",
+      "op": "Joe Slick",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:28",
+      "wc": "Middleweight",
+      "tb": false,
+      "ev": "UFC 23: Ultimate Japan 2"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Royce Gracie",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:07",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Scott Baker",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "6:41",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Trent Jenkins",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "0:52",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Trent Jenkins": [
+    {
+      "dt": "1995-12-16",
+      "op": "Mark Hall",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "5:29",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC - Ultimate Ultimate '95"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Jason DeLucia",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "0:52",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Ken Shamrock": [
+    {
+      "dt": "2006-10-10",
+      "op": "Tito Ortiz",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "2:23",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "Ortiz vs Shamrock 3: The Final Chapter"
+    },
+    {
+      "dt": "2006-07-08",
+      "op": "Tito Ortiz",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:18",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 61: Bitter Rivals"
+    },
+    {
+      "dt": "2005-04-09",
+      "op": "Rich Franklin",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "2:42",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "The Ultimate Fighter: Team Couture vs. Team Liddell Finale"
+    },
+    {
+      "dt": "2004-06-19",
+      "op": "Kimo Leopoldo",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:26",
+      "wc": "Heavyweight",
+      "tb": false,
+      "ev": "UFC 48: Payback"
+    },
+    {
+      "dt": "2002-11-22",
+      "op": "Tito Ortiz",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 3,
+      "ti": "5:00",
+      "wc": "Light Heavyweight",
+      "tb": false,
+      "ev": "UFC 40: Vendetta"
+    },
+    {
+      "dt": "1996-12-07",
+      "op": "Brian Johnston",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "5:48",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC - Ultimate Ultimate '96"
+    },
+    {
+      "dt": "1996-05-17",
+      "op": "Dan Severn",
+      "re": "L",
+      "me": "Decision - Split",
+      "rn": 3,
+      "ti": "3:00",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 9: Motor City Madness"
+    },
+    {
+      "dt": "1996-02-16",
+      "op": "Kimo Leopoldo",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:24",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 8: David vs Goliath"
+    },
+    {
+      "dt": "1995-09-08",
+      "op": "Oleg Taktarov",
+      "re": "NC",
+      "me": "Other",
+      "rn": 2,
+      "ti": "3:00",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 7: The Brawl in Buffalo"
+    },
+    {
+      "dt": "1995-07-14",
+      "op": "Dan Severn",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "2:14",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 6: Clash of the Titans"
+    },
+    {
+      "dt": "1995-04-07",
+      "op": "Royce Gracie",
+      "re": "NC",
+      "me": "Other",
+      "rn": 2,
+      "ti": "5:00",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 5: The Return of the Beast"
+    },
+    {
+      "dt": "1994-09-09",
+      "op": "Felix Lee Mitchell",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "4:34",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 3: The American Dream"
+    },
+    {
+      "dt": "1994-09-09",
+      "op": "Christophe Leninger",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:49",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 3: The American Dream"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Royce Gracie",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "0:57",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Patrick Smith",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:49",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Kevin Rosier": [
+    {
+      "dt": "1994-12-16",
+      "op": "Joe Charles",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "0:14",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 4: Revenge of the Warriors"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Gerard Gordeau",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:59",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Zane Frazier",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:20",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Patrick Smith": [
+    {
+      "dt": "1995-07-14",
+      "op": "Rudyard Moncayo",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:08",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 6: Clash of the Titans"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Royce Gracie",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "1:17",
+      "wc": "Unknown",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Johnny Rhodes",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:07",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Scott Morris",
+      "re": "W",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:30",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1994-03-11",
+      "op": "Ray Wizard",
+      "re": "W",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "0:58",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 2: No Way Out"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Ken Shamrock",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "1:49",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Art Jimmerson": [
+    {
+      "dt": "1993-11-12",
+      "op": "Royce Gracie",
+      "re": "L",
+      "me": "Submission",
+      "rn": 1,
+      "ti": "2:18",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Zane Frazier": [
+    {
+      "dt": "1996-05-17",
+      "op": "Cal Worsham",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "3:14",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 9: Motor City Madness"
+    },
+    {
+      "dt": "1993-11-12",
+      "op": "Kevin Rosier",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "4:20",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
+  "Teila Tuli": [
+    {
+      "dt": "1993-11-12",
+      "op": "Gerard Gordeau",
+      "re": "L",
+      "me": "KO/TKO",
+      "rn": 1,
+      "ti": "0:26",
+      "wc": "Open Weight",
+      "tb": false,
+      "ev": "UFC 1: The Beginning"
+    }
+  ],
   "Jiri Prochazka": [
     {
       "dt": "2026-11-21",
@@ -18637,151 +21254,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Moreno vs. Erceg"
     }
   ],
-  "Roman Kopylov": [
-    {
-      "dt": "2026-10-03",
-      "op": "Ateba Gautier",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "3:12",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 332: Silva vs. Wang"
-    },
-    {
-      "dt": "2026-05-09",
-      "op": "Marco Tulio",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 328: Chimaev vs. Strickland"
-    },
-    {
-      "dt": "2025-11-15",
-      "op": "Gregory Rodrigues",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 322: Della Maddalena vs. Makhachev"
-    },
-    {
-      "dt": "2025-07-19",
-      "op": "Paulo Costa",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 318: Holloway vs. Poirier 3"
-    },
-    {
-      "dt": "2025-01-11",
-      "op": "Chris Curtis",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "4:59",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Dern vs. Ribas 2"
-    },
-    {
-      "dt": "2024-06-01",
-      "op": "Cesar Almeida",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 302: Makhachev vs. Poirier"
-    },
-    {
-      "dt": "2024-02-17",
-      "op": "Anthony Hernandez",
-      "re": "L",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "3:23",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 298: Volkanovski vs. Topuria"
-    },
-    {
-      "dt": "2023-09-16",
-      "op": "Josh Fremd",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "4:44",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "Noche UFC: Grasso vs. Shevchenko 2"
-    },
-    {
-      "dt": "2023-07-29",
-      "op": "Claudio Ribeiro",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "0:33",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 291: Poirier vs. Gaethje 2"
-    },
-    {
-      "dt": "2023-01-14",
-      "op": "Punahele Soriano",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:19",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Strickland vs. Imavov"
-    },
-    {
-      "dt": "2022-09-03",
-      "op": "Alessio Di Chirico",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "1:09",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Gane vs. Tuivasa"
-    },
-    {
-      "dt": "2021-10-30",
-      "op": "Albert Duraev",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 267: Blachowicz vs. Teixeira"
-    },
-    {
-      "dt": "2019-11-09",
-      "op": "Karl Roberson",
-      "re": "L",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "4:01",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Zabit vs. Kattar"
-    }
-  ],
   "Imanol Rodriguez": [
     {
       "dt": "2026-10-03",
@@ -21015,19 +23487,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Yan vs. Dvalishvili"
     }
   ],
-  "Mahammadali Osmanli": [
-    {
-      "dt": "2026-09-26",
-      "op": "Ilimbek Akylbek",
-      "re": "L",
-      "me": "DQ",
-      "rn": 1,
-      "ti": "2:19",
-      "wc": "Bantamweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Rosas Jr. vs. Barcelos"
-    }
-  ],
   "Ilimbek Akylbek": [
     {
       "dt": "2026-09-26",
@@ -21326,52 +23785,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Shevchenko vs. Carmouche 2"
     }
   ],
-  "Robert Bryczek": [
-    {
-      "dt": "2026-09-26",
-      "op": "Rodolfo Vieira",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Rosas Jr. vs. Barcelos"
-    },
-    {
-      "dt": "2026-05-02",
-      "op": "Cam Rowston",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Della Maddalena vs. Prates"
-    },
-    {
-      "dt": "2025-09-06",
-      "op": "Brad Tavares",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "1:43",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Imavov vs. Borralho"
-    },
-    {
-      "dt": "2024-02-10",
-      "op": "Ihor Potieria",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Hermansson vs. Pyfer"
-    }
-  ],
   "Rodolfo Bellato": [
     {
       "dt": "2026-09-26",
@@ -21462,85 +23875,6 @@ export const FIGHT_HISTORY = {
       "wc": "Catch Weight",
       "tb": false,
       "ev": "UFC Fight Night: Allen vs. Costa"
-    }
-  ],
-  "Elves Brener": [
-    {
-      "dt": "2026-09-26",
-      "op": "Josiah Harrell",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:14",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Rosas Jr. vs. Barcelos"
-    },
-    {
-      "dt": "2025-08-02",
-      "op": "Esteban Ribovics",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Taira vs. Park"
-    },
-    {
-      "dt": "2024-08-03",
-      "op": "Joel Alvarez",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "3:36",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Sandhagen vs. Nurmagomedov"
-    },
-    {
-      "dt": "2024-05-04",
-      "op": "Myktybek Orolbai",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC 301: Pantoja vs. Erceg"
-    },
-    {
-      "dt": "2023-11-04",
-      "op": "Kaynan Kruschewsky",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:01",
-      "wc": "Catch Weight",
-      "tb": false,
-      "ev": "UFC Fight Night: Almeida vs. Lewis"
-    },
-    {
-      "dt": "2023-07-01",
-      "op": "Guram Kutateladze",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "3:17",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Strickland vs. Magomedov"
-    },
-    {
-      "dt": "2023-02-11",
-      "op": "Zubaira Tukhugov",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC 284: Makhachev vs. Volkanovski"
     }
   ],
   "Josiah Harrell": [
@@ -29055,19 +31389,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Rivera vs. Moraes"
     }
   ],
-  "Pavel Andrusca": [
-    {
-      "dt": "2026-09-05",
-      "op": "Nathaniel Wood",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Hooker vs. Parnasse"
-    }
-  ],
   "Michael Aljarouj": [
     {
       "dt": "2026-09-05",
@@ -33186,140 +35507,6 @@ export const FIGHT_HISTORY = {
       "wc": "Lightweight",
       "tb": false,
       "ev": "UFC 187: Johnson vs Cormier"
-    }
-  ],
-  "Ian Machado Garry": [
-    {
-      "dt": "2026-08-15",
-      "op": "Islam Makhachev",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 330: Makhachev vs. Machado Garry"
-    },
-    {
-      "dt": "2025-11-22",
-      "op": "Belal Muhammad",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Tsarukyan vs. Hooker"
-    },
-    {
-      "dt": "2025-04-26",
-      "op": "Carlos Prates",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Machado Garry vs. Prates"
-    },
-    {
-      "dt": "2024-12-07",
-      "op": "Shavkat Rakhmonov",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 310: Pantoja vs. Asakura"
-    },
-    {
-      "dt": "2024-06-29",
-      "op": "Michael Page",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 303: Pereira vs. Prochazka 2"
-    },
-    {
-      "dt": "2024-02-17",
-      "op": "Geoff Neal",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 298: Volkanovski vs. Topuria"
-    },
-    {
-      "dt": "2023-08-19",
-      "op": "Neil Magny",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 292: Sterling vs. O'Malley"
-    },
-    {
-      "dt": "2023-05-13",
-      "op": "Daniel Rodriguez",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "2:57",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Rozenstruik vs. Almeida"
-    },
-    {
-      "dt": "2023-03-04",
-      "op": "Song Kenan",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "4:22",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 285: Jones vs. Gane"
-    },
-    {
-      "dt": "2022-07-02",
-      "op": "Gabe Green",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 276: Adesanya vs. Cannonier"
-    },
-    {
-      "dt": "2022-04-09",
-      "op": "Darian Weeks",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 273: Volkanovski vs. The Korean Zombie"
-    },
-    {
-      "dt": "2021-11-06",
-      "op": "Jordan Williams",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:59",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 268: Usman vs. Covington 2"
     }
   ],
   "Mackenzie Dern": [
@@ -41481,107 +43668,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Adesanya vs. Imavov"
     }
   ],
-  "Mateusz Rebecki": [
-    {
-      "dt": "2026-08-01",
-      "op": "Kyle Prepolec",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:41",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Medic vs. Rodriguez"
-    },
-    {
-      "dt": "2026-05-09",
-      "op": "Grant Dawson",
-      "re": "L",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "4:42",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC 328: Chimaev vs. Strickland"
-    },
-    {
-      "dt": "2025-10-25",
-      "op": "Ludovit Klein",
-      "re": "L",
-      "me": "Decision - Majority",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC 321: Aspinall vs. Gane"
-    },
-    {
-      "dt": "2025-08-02",
-      "op": "Chris Duncan",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Taira vs. Park"
-    },
-    {
-      "dt": "2024-10-26",
-      "op": "Myktybek Orolbai",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Catch Weight",
-      "tb": false,
-      "ev": "UFC 308: Topuria vs. Holloway"
-    },
-    {
-      "dt": "2024-05-11",
-      "op": "Diego Ferreira",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "4:51",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Lewis vs. Nascimento"
-    },
-    {
-      "dt": "2023-11-11",
-      "op": "Roosevelt Roberts",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "3:08",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC 295: Prochazka vs. Pereira"
-    },
-    {
-      "dt": "2023-06-24",
-      "op": "Loik Radzhabov",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "2:36",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Topuria"
-    },
-    {
-      "dt": "2023-01-14",
-      "op": "Nick Fiore",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Strickland vs. Imavov"
-    }
-  ],
   "Kyle Prepolec": [
     {
       "dt": "2026-08-01",
@@ -42806,19 +44892,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC 286: Edwards vs. Usman 3"
     }
   ],
-  "Magomed Tuchalov": [
-    {
-      "dt": "2026-07-25",
-      "op": "Brendson Ribeiro",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Ankalaev vs. Guskov"
-    }
-  ],
   "Mike Davis": [
     {
       "dt": "2026-07-25",
@@ -43030,19 +45103,6 @@ export const FIGHT_HISTORY = {
       "wc": "Bantamweight",
       "tb": false,
       "ev": "UFC 170: Rousey vs McMann"
-    }
-  ],
-  "Abdul Hussein": [
-    {
-      "dt": "2026-07-25",
-      "op": "Cody Gibson",
-      "re": "W",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "3:07",
-      "wc": "Bantamweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Ankalaev vs. Guskov"
     }
   ],
   "Dricus Du Plessis": [
@@ -45876,41 +47936,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Hall vs. Silva"
     }
   ],
-  "Luke Riley": [
-    {
-      "dt": "2026-07-11",
-      "op": "Kai Kamaka III",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "3:03",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC 329: McGregor vs. Holloway 2"
-    },
-    {
-      "dt": "2026-03-21",
-      "op": "Michael Aswell Jr.",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Evloev vs. Murphy"
-    },
-    {
-      "dt": "2025-11-22",
-      "op": "Bogdan Grad",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "0:30",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Tsarukyan vs. Hooker"
-    }
-  ],
   "Farid Basharat": [
     {
       "dt": "2026-07-11",
@@ -47105,239 +49130,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Overeem vs. Volkov"
     }
   ],
-  "Ion Cutelaba": [
-    {
-      "dt": "2026-06-20",
-      "op": "Navajo Stirling",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:23",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Kape vs. Horiguchi"
-    },
-    {
-      "dt": "2026-03-14",
-      "op": "Oumar Sy",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:24",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Vallejos"
-    },
-    {
-      "dt": "2025-05-10",
-      "op": "Modestas Bukauskas",
-      "re": "L",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 315: Muhammad vs. Della Maddalena"
-    },
-    {
-      "dt": "2025-02-22",
-      "op": "Ibo Aslan",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "2:51",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Cejudo vs. Song"
-    },
-    {
-      "dt": "2024-09-28",
-      "op": "Ivan Erslan",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Moicano vs. Saint Denis"
-    },
-    {
-      "dt": "2024-03-09",
-      "op": "Philipe Lins",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 299: O'Malley vs. Vera 2"
-    },
-    {
-      "dt": "2023-04-15",
-      "op": "Tanner Boser",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "2:05",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Holloway vs. Allen"
-    },
-    {
-      "dt": "2022-11-19",
-      "op": "Kennedy Nzechukwu",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "1:02",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Nzechukwu vs. Cutelaba"
-    },
-    {
-      "dt": "2022-09-10",
-      "op": "Johnny Walker",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:37",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 279: Diaz vs. Ferguson"
-    },
-    {
-      "dt": "2022-05-14",
-      "op": "Ryan Spann",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "2:22",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Blachowicz vs. Rakic"
-    },
-    {
-      "dt": "2021-09-18",
-      "op": "Devin Clark",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Smith vs. Spann"
-    },
-    {
-      "dt": "2021-05-01",
-      "op": "Dustin Jacoby",
-      "re": "NC",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Reyes vs. Prochazka"
-    },
-    {
-      "dt": "2020-10-24",
-      "op": "Magomed Ankalaev",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:19",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 254: Khabib vs. Gaethje"
-    },
-    {
-      "dt": "2020-02-29",
-      "op": "Magomed Ankalaev",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "0:38",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Benavidez vs. Figueiredo"
-    },
-    {
-      "dt": "2019-09-28",
-      "op": "Khalil Rountree Jr.",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "2:35",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Hermansson vs. Cannonier"
-    },
-    {
-      "dt": "2019-04-27",
-      "op": "Glover Teixeira",
-      "re": "L",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "3:37",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Jacare vs. Hermansson"
-    },
-    {
-      "dt": "2018-07-28",
-      "op": "Gadzhimurad Antigulov",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:25",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Alvarez vs. Poirier 2"
-    },
-    {
-      "dt": "2017-06-10",
-      "op": "Henrique da Silva",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "0:22",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Lewis vs. Hunt"
-    },
-    {
-      "dt": "2016-12-03",
-      "op": "Jared Cannonier",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "The Ultimate Fighter: Tournament of Champions Finale"
-    },
-    {
-      "dt": "2016-10-01",
-      "op": "Jonathan Wilson",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Lineker vs. Dodson"
-    },
-    {
-      "dt": "2016-06-18",
-      "op": "Misha Cirkunov",
-      "re": "L",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "1:22",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: MacDonald vs Thompson"
-    }
-  ],
   "Hyder Amil": [
     {
       "dt": "2026-06-20",
@@ -47834,19 +49626,6 @@ export const FIGHT_HISTORY = {
       "wc": "Bantamweight",
       "tb": false,
       "ev": "UFC Fight Night: Holloway vs. Allen"
-    }
-  ],
-  "Levan Chokheli": [
-    {
-      "dt": "2026-06-20",
-      "op": "Leon Shahbazyan",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "0:23",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Kape vs. Horiguchi"
     }
   ],
   "Karol Rosa": [
@@ -50191,261 +51970,6 @@ export const FIGHT_HISTORY = {
       "wc": "Featherweight",
       "tb": false,
       "ev": "UFC Fight Night: Taira vs. Park"
-    }
-  ],
-  "Bruno Silva": [
-    {
-      "dt": "2026-06-06",
-      "op": "Edgar Chairez",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:13",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Muhammad vs. Bonfim"
-    },
-    {
-      "dt": "2026-03-14",
-      "op": "Charles Johnson",
-      "re": "L",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Vallejos"
-    },
-    {
-      "dt": "2025-10-18",
-      "op": "HyunSung Park",
-      "re": "W",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "2:15",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: De Ridder vs. Allen"
-    },
-    {
-      "dt": "2025-06-07",
-      "op": "Joshua Van",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "4:01",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC 316: Dvalishvili vs. O'Malley 2"
-    },
-    {
-      "dt": "2025-05-10",
-      "op": "Marc-Andre Barriault",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:27",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 315: Muhammad vs. Della Maddalena"
-    },
-    {
-      "dt": "2024-12-14",
-      "op": "Manel Kape",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "1:57",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Covington vs. Buckley"
-    },
-    {
-      "dt": "2024-10-26",
-      "op": "Ismail Naurdiev",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 308: Topuria vs. Holloway"
-    },
-    {
-      "dt": "2024-07-20",
-      "op": "Cody Durden",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "2:58",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Lemos vs. Jandiroba"
-    },
-    {
-      "dt": "2024-03-30",
-      "op": "Chris Weidman",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "2:18",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Blanchfield vs. Fiorot"
-    },
-    {
-      "dt": "2023-10-21",
-      "op": "Shara Magomedov",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 294: Makhachev vs. Volkanovski 2"
-    },
-    {
-      "dt": "2023-06-24",
-      "op": "Brendan Allen",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:39",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Topuria"
-    },
-    {
-      "dt": "2023-04-22",
-      "op": "Brad Tavares",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "3:35",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Pavlovich vs. Blaydes"
-    },
-    {
-      "dt": "2023-03-11",
-      "op": "Tyson Nam",
-      "re": "W",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "1:23",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Yan vs. Dvalishvili"
-    },
-    {
-      "dt": "2022-08-13",
-      "op": "Gerald Meerschaert",
-      "re": "L",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "1:39",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Vera vs. Cruz"
-    },
-    {
-      "dt": "2022-03-12",
-      "op": "Alex Pereira",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Santos vs. Ankalaev"
-    },
-    {
-      "dt": "2021-12-11",
-      "op": "Jordan Wright",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:28",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 269: Oliveira vs. Poirier"
-    },
-    {
-      "dt": "2021-10-16",
-      "op": "Andrew Sanchez",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "2:35",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Ladd vs. Dumont"
-    },
-    {
-      "dt": "2021-06-19",
-      "op": "Wellington Turman",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:45",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Jung vs. Ige"
-    },
-    {
-      "dt": "2021-05-22",
-      "op": "Victor Rodriguez",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:00",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Font vs. Garbrandt"
-    },
-    {
-      "dt": "2021-03-20",
-      "op": "JP Buys",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "2:56",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Brunson vs. Holland"
-    },
-    {
-      "dt": "2020-10-10",
-      "op": "Tagir Ulanbekov",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Moraes vs. Sandhagen"
-    },
-    {
-      "dt": "2020-03-14",
-      "op": "David Dvorak",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Lee vs. Oliveira"
-    },
-    {
-      "dt": "2019-10-05",
-      "op": "Khalid Taha",
-      "re": "NC",
-      "me": "Overturned",
-      "rn": 3,
-      "ti": "3:00",
-      "wc": "Bantamweight",
-      "tb": false,
-      "ev": "UFC 243: Whittaker vs. Adesanya"
     }
   ],
   "Jordan Leavitt": [
@@ -53691,76 +55215,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC 71: Liddell vs Jackson"
     }
   ],
-  "Yaroslav Amosov": [
-    {
-      "dt": "2026-05-09",
-      "op": "Joel Alvarez",
-      "re": "W",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "1:13",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 328: Chimaev vs. Strickland"
-    },
-    {
-      "dt": "2025-12-13",
-      "op": "Neil Magny",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "3:14",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Royval vs. Kape"
-    }
-  ],
-  "Marco Tulio": [
-    {
-      "dt": "2026-05-09",
-      "op": "Roman Kopylov",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 328: Chimaev vs. Strickland"
-    },
-    {
-      "dt": "2025-11-08",
-      "op": "Christian Leroy Duncan",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:20",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Bonfim vs. Brown"
-    },
-    {
-      "dt": "2025-04-12",
-      "op": "Tresean Gore",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:16",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 314: Volkanovski vs. Lopes"
-    },
-    {
-      "dt": "2025-01-11",
-      "op": "Ihor Potieria",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "3:04",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Dern vs. Ribas 2"
-    }
-  ],
   "Pat Sabatini": [
     {
       "dt": "2026-05-09",
@@ -55326,74 +56780,6 @@ export const FIGHT_HISTORY = {
       "wc": "Women's Bantamweight",
       "tb": false,
       "ev": "UFC Fight Night: Ulberg vs. Reyes"
-    }
-  ],
-  "Jafel Filho": [
-    {
-      "dt": "2026-04-25",
-      "op": "Cody Durden",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Bantamweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Sterling vs. Zalal"
-    },
-    {
-      "dt": "2025-10-11",
-      "op": "Clayton Carpenter",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:42",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Oliveira vs. Gamrot"
-    },
-    {
-      "dt": "2025-05-31",
-      "op": "Allan Nascimento",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Blanchfield vs. Barber"
-    },
-    {
-      "dt": "2024-03-16",
-      "op": "Ode Osbourne",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:27",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Tuivasa vs. Tybura"
-    },
-    {
-      "dt": "2023-07-22",
-      "op": "Daniel Barez",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "3:26",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Aspinall vs. Tybura"
-    },
-    {
-      "dt": "2023-03-18",
-      "op": "Muhammad Mokaev",
-      "re": "L",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "4:32",
-      "wc": "Flyweight",
-      "tb": false,
-      "ev": "UFC 286: Edwards vs. Usman 3"
     }
   ],
   "Lucas Brennan": [
@@ -57214,217 +58600,6 @@ export const FIGHT_HISTORY = {
       "wc": "Middleweight",
       "tb": false,
       "ev": "UFC 311: Makhachev vs. Moicano"
-    }
-  ],
-  "Israel Adesanya": [
-    {
-      "dt": "2026-03-28",
-      "op": "Joe Pyfer",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "4:18",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Adesanya vs. Pyfer"
-    },
-    {
-      "dt": "2025-02-01",
-      "op": "Nassourdine Imavov",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "0:30",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Adesanya vs. Imavov"
-    },
-    {
-      "dt": "2024-08-17",
-      "op": "Dricus Du Plessis",
-      "re": "L",
-      "me": "Submission",
-      "rn": 4,
-      "ti": "3:38",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 305: Du Plessis vs. Adesanya"
-    },
-    {
-      "dt": "2023-09-09",
-      "op": "Sean Strickland",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 293: Adesanya vs. Strickland"
-    },
-    {
-      "dt": "2023-04-08",
-      "op": "Alex Pereira",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "4:21",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 287: Pereira vs. Adesanya 2"
-    },
-    {
-      "dt": "2022-11-12",
-      "op": "Alex Pereira",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 5,
-      "ti": "2:01",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 281: Adesanya vs. Pereira"
-    },
-    {
-      "dt": "2022-07-02",
-      "op": "Jared Cannonier",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 276: Adesanya vs. Cannonier"
-    },
-    {
-      "dt": "2022-02-12",
-      "op": "Robert Whittaker",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 271: Adesanya vs. Whittaker 2"
-    },
-    {
-      "dt": "2021-06-12",
-      "op": "Marvin Vettori",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 263: Adesanya vs. Vettori 2"
-    },
-    {
-      "dt": "2021-03-06",
-      "op": "Jan Blachowicz",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 259: Blachowicz vs. Adesanya"
-    },
-    {
-      "dt": "2020-09-26",
-      "op": "Paulo Costa",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:59",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 253: Adesanya vs. Costa"
-    },
-    {
-      "dt": "2020-03-07",
-      "op": "Yoel Romero",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 248: Adesanya vs. Romero"
-    },
-    {
-      "dt": "2019-10-05",
-      "op": "Robert Whittaker",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:33",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 243: Whittaker vs. Adesanya"
-    },
-    {
-      "dt": "2019-04-13",
-      "op": "Kelvin Gastelum",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 236: Holloway vs. Poirier 2"
-    },
-    {
-      "dt": "2019-02-09",
-      "op": "Anderson Silva",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 234: Adesanya vs. Silva"
-    },
-    {
-      "dt": "2018-11-03",
-      "op": "Derek Brunson",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:51",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 230: Cormier vs. Lewis"
-    },
-    {
-      "dt": "2018-07-06",
-      "op": "Brad Tavares",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 5,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "The Ultimate Fighter: Undefeated Finale"
-    },
-    {
-      "dt": "2018-04-14",
-      "op": "Marvin Vettori",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Poirier vs. Gaethje"
-    },
-    {
-      "dt": "2018-02-10",
-      "op": "Rob Wilkinson",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:37",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 221: Romero vs. Rockhold"
     }
   ],
   "Joe Pyfer": [
@@ -59285,19 +60460,6 @@ export const FIGHT_HISTORY = {
       "wc": "Bantamweight",
       "tb": false,
       "ev": "UFC 283: Teixeira vs. Hill"
-    }
-  ],
-  "Hecher Sosa": [
-    {
-      "dt": "2026-03-14",
-      "op": "Luan Lacerda",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Bantamweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Vallejos"
     }
   ],
   "Sam Hughes": [
@@ -62467,52 +63629,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Blanchfield vs. Fiorot"
     }
   ],
-  "Mairon Santos": [
-    {
-      "dt": "2025-12-06",
-      "op": "Muhammad Naimov",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "0:21",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC 323: Dvalishvili vs. Yan 2"
-    },
-    {
-      "dt": "2025-05-17",
-      "op": "Sodiq Yusuff",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Lightweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Burns vs. Morales"
-    },
-    {
-      "dt": "2025-03-08",
-      "op": "Francis Marshall",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC 313: Pereira vs. Ankalaev"
-    },
-    {
-      "dt": "2024-08-24",
-      "op": "Kaan Ofli",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "1:30",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Cannonier vs. Borralho"
-    }
-  ],
   "Volkan Oezdemir": [
     {
       "dt": "2025-11-22",
@@ -64522,151 +65638,6 @@ export const FIGHT_HISTORY = {
       "wc": "Heavyweight",
       "tb": false,
       "ev": "UFC Fight Night: Whittaker vs. Till"
-    }
-  ],
-  "JunYong Park": [
-    {
-      "dt": "2025-10-25",
-      "op": "Ikram Aliskerov",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 321: Aspinall vs. Gane"
-    },
-    {
-      "dt": "2025-06-21",
-      "op": "Ismail Naurdiev",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Hill vs. Rountree Jr."
-    },
-    {
-      "dt": "2024-10-12",
-      "op": "Brad Tavares",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Royval vs. Taira"
-    },
-    {
-      "dt": "2023-12-09",
-      "op": "Andre Muniz",
-      "re": "L",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Song vs. Gutierrez"
-    },
-    {
-      "dt": "2023-07-15",
-      "op": "Albert Duraev",
-      "re": "W",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "4:45",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Holm vs. Bueno Silva"
-    },
-    {
-      "dt": "2023-02-04",
-      "op": "Denis Tiuliulin",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:05",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Lewis vs. Spivac"
-    },
-    {
-      "dt": "2022-10-29",
-      "op": "Joseph Holmes",
-      "re": "W",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "3:04",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Kattar vs. Allen"
-    },
-    {
-      "dt": "2022-05-21",
-      "op": "Eryk Anders",
-      "re": "W",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Holm vs. Vieira"
-    },
-    {
-      "dt": "2021-10-23",
-      "op": "Gregory Rodrigues",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "3:13",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Costa vs. Vettori"
-    },
-    {
-      "dt": "2021-05-08",
-      "op": "Tafon Nchukwi",
-      "re": "W",
-      "me": "Decision - Majority",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Rodriguez vs. Waterson"
-    },
-    {
-      "dt": "2020-10-17",
-      "op": "John Phillips",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Ortega vs. The Korean Zombie"
-    },
-    {
-      "dt": "2019-12-21",
-      "op": "Marc-Andre Barriault",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Edgar vs. The Korean Zombie"
-    },
-    {
-      "dt": "2019-08-31",
-      "op": "Anthony Hernandez",
-      "re": "L",
-      "me": "Submission",
-      "rn": 2,
-      "ti": "4:39",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Andrade vs. Zhang"
     }
   ],
   "Hamdy Abdelwahab": [
@@ -67581,30 +68552,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC Fight Night: Strickland vs. Magomedov"
     }
   ],
-  "Uran Satybaldiev": [
-    {
-      "dt": "2025-08-23",
-      "op": "Diyar Nurgozhay",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "2:45",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Walker vs. Zhang"
-    },
-    {
-      "dt": "2025-04-05",
-      "op": "Martin Buday",
-      "re": "L",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Heavyweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Murphy"
-    }
-  ],
   "Jessica Andrade": [
     {
       "dt": "2025-08-16",
@@ -69259,19 +70206,6 @@ export const FIGHT_HISTORY = {
       "wc": "Featherweight",
       "tb": false,
       "ev": "UFC 314: Volkanovski vs. Lopes"
-    }
-  ],
-  "Islam Dulatov": [
-    {
-      "dt": "2025-07-19",
-      "op": "Adam Fugitt",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:06",
-      "wc": "Welterweight",
-      "tb": false,
-      "ev": "UFC 318: Holloway vs. Poirier 3"
     }
   ],
   "Marcin Prachnio": [
@@ -74828,52 +75762,6 @@ export const FIGHT_HISTORY = {
       "wc": "Heavyweight",
       "tb": false,
       "ev": "UFC 243: Whittaker vs. Adesanya"
-    }
-  ],
-  "Gabriel Santos": [
-    {
-      "dt": "2025-02-08",
-      "op": "Jack Jenkins",
-      "re": "W",
-      "me": "Submission",
-      "rn": 3,
-      "ti": "2:06",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC 312: Du Plessis vs. Strickland 2"
-    },
-    {
-      "dt": "2024-09-07",
-      "op": "Yizha",
-      "re": "W",
-      "me": "Decision - Unanimous",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Burns vs. Brady"
-    },
-    {
-      "dt": "2023-06-24",
-      "op": "David Onama",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 2,
-      "ti": "4:13",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC Fight Night: Emmett vs. Topuria"
-    },
-    {
-      "dt": "2023-03-18",
-      "op": "Lerone Murphy",
-      "re": "L",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Featherweight",
-      "tb": false,
-      "ev": "UFC 286: Edwards vs. Usman 3"
     }
   ],
   "Kevin Jousset": [
@@ -195548,151 +196436,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC 64: Unstoppable"
     }
   ],
-  "Ken Shamrock": [
-    {
-      "dt": "2006-10-10",
-      "op": "Tito Ortiz",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "2:23",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "Ortiz vs Shamrock 3: The Final Chapter"
-    },
-    {
-      "dt": "2006-07-08",
-      "op": "Tito Ortiz",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:18",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 61: Bitter Rivals"
-    },
-    {
-      "dt": "2005-04-09",
-      "op": "Rich Franklin",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "2:42",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "The Ultimate Fighter: Team Couture vs. Team Liddell Finale"
-    },
-    {
-      "dt": "2004-06-19",
-      "op": "Kimo Leopoldo",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:26",
-      "wc": "Heavyweight",
-      "tb": false,
-      "ev": "UFC 48: Payback"
-    },
-    {
-      "dt": "2002-11-22",
-      "op": "Tito Ortiz",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 3,
-      "ti": "5:00",
-      "wc": "Light Heavyweight",
-      "tb": false,
-      "ev": "UFC 40: Vendetta"
-    },
-    {
-      "dt": "1996-12-07",
-      "op": "Brian Johnston",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "5:48",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC - Ultimate Ultimate '96"
-    },
-    {
-      "dt": "1996-05-17",
-      "op": "Dan Severn",
-      "re": "L",
-      "me": "Decision - Split",
-      "rn": 3,
-      "ti": "3:00",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 9: Motor City Madness"
-    },
-    {
-      "dt": "1996-02-16",
-      "op": "Kimo Leopoldo",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:24",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 8: David vs Goliath"
-    },
-    {
-      "dt": "1995-09-08",
-      "op": "Oleg Taktarov",
-      "re": "NC",
-      "me": "Other",
-      "rn": 2,
-      "ti": "3:00",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 7: The Brawl in Buffalo"
-    },
-    {
-      "dt": "1995-07-14",
-      "op": "Dan Severn",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "2:14",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 6: Clash of the Titans"
-    },
-    {
-      "dt": "1995-04-07",
-      "op": "Royce Gracie",
-      "re": "NC",
-      "me": "Other",
-      "rn": 2,
-      "ti": "5:00",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 5: The Return of the Beast"
-    },
-    {
-      "dt": "1994-09-09",
-      "op": "Felix Lee Mitchell",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:34",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 3: The American Dream"
-    },
-    {
-      "dt": "1994-09-09",
-      "op": "Christophe Leninger",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:49",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 3: The American Dream"
-    }
-  ],
   "Crafton Wallace": [
     {
       "dt": "2006-10-10",
@@ -196055,118 +196798,6 @@ export const FIGHT_HISTORY = {
       "wc": "Middleweight",
       "tb": false,
       "ev": "The Ultimate Fighter: Team Ortiz vs. Team Shamrock Finale"
-    }
-  ],
-  "Royce Gracie": [
-    {
-      "dt": "2006-05-27",
-      "op": "Matt Hughes",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "4:39",
-      "wc": "Catch Weight",
-      "tb": false,
-      "ev": "UFC 60: Hughes vs Gracie"
-    },
-    {
-      "dt": "1995-04-07",
-      "op": "Ken Shamrock",
-      "re": "NC",
-      "me": "Other",
-      "rn": 2,
-      "ti": "5:00",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 5: The Return of the Beast"
-    },
-    {
-      "dt": "1994-12-16",
-      "op": "Dan Severn",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "15:49",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 4: Revenge of the Warriors"
-    },
-    {
-      "dt": "1994-12-16",
-      "op": "Keith Hackney",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "5:32",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 4: Revenge of the Warriors"
-    },
-    {
-      "dt": "1994-12-16",
-      "op": "Ron van Clief",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "3:49",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 4: Revenge of the Warriors"
-    },
-    {
-      "dt": "1994-09-09",
-      "op": "Kimo Leopoldo",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "4:40",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 3: The American Dream"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Patrick Smith",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:17",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Remco Pardoel",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "1:31",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Jason DeLucia",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "1:07",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Minoki Ichihara",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "5:08",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
     }
   ],
   "Fabiano Scherner": [
@@ -200300,41 +200931,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC 23: Ultimate Japan 2"
     }
   ],
-  "Jason DeLucia": [
-    {
-      "dt": "1999-11-19",
-      "op": "Joe Slick",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:28",
-      "wc": "Middleweight",
-      "tb": false,
-      "ev": "UFC 23: Ultimate Japan 2"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Royce Gracie",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "1:07",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Scott Baker",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "6:41",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    }
-  ],
   "Keiichiro Yamamiya": [
     {
       "dt": "1999-11-19",
@@ -202873,19 +203469,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC 9: Motor City Madness"
     }
   ],
-  "Zane Frazier": [
-    {
-      "dt": "1996-05-17",
-      "op": "Cal Worsham",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "3:14",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 9: Motor City Madness"
-    }
-  ],
   "Paul Herrera": [
     {
       "dt": "1996-02-16",
@@ -203105,19 +203688,6 @@ export const FIGHT_HISTORY = {
       "wc": "Unknown",
       "tb": false,
       "ev": "UFC 3: The American Dream"
-    }
-  ],
-  "Trent Jenkins": [
-    {
-      "dt": "1995-12-16",
-      "op": "Mark Hall",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "5:29",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC - Ultimate Ultimate '95"
     }
   ],
   "Scott Bessac": [
@@ -203384,63 +203954,6 @@ export const FIGHT_HISTORY = {
       "ev": "UFC 4: Revenge of the Warriors"
     }
   ],
-  "Patrick Smith": [
-    {
-      "dt": "1995-07-14",
-      "op": "Rudyard Moncayo",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "1:08",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 6: Clash of the Titans"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Royce Gracie",
-      "re": "L",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "1:17",
-      "wc": "Unknown",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Johnny Rhodes",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "1:07",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Scott Morris",
-      "re": "W",
-      "me": "KO/TKO",
-      "rn": 1,
-      "ti": "0:30",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    },
-    {
-      "dt": "1994-03-11",
-      "op": "Ray Wizard",
-      "re": "W",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "0:58",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 2: No Way Out"
-    }
-  ],
   "Rudyard Moncayo": [
     {
       "dt": "1995-07-14",
@@ -203642,19 +204155,6 @@ export const FIGHT_HISTORY = {
       "me": "KO/TKO",
       "rn": 1,
       "ti": "4:55",
-      "wc": "Open Weight",
-      "tb": false,
-      "ev": "UFC 4: Revenge of the Warriors"
-    }
-  ],
-  "Kevin Rosier": [
-    {
-      "dt": "1994-12-16",
-      "op": "Joe Charles",
-      "re": "L",
-      "me": "Submission",
-      "rn": 1,
-      "ti": "0:14",
       "wc": "Open Weight",
       "tb": false,
       "ev": "UFC 4: Revenge of the Warriors"
