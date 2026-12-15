@@ -1,0 +1,49 @@
+{
+  "builderVersion": "pit_dataset_v1",
+  "generatorCommit": "b35ac918cf6b0bb8417050e5b3ec3a014df30b63",
+  "builtAt": "2026-12-15T16:33:19+00:00",
+  "sources": {
+    "ufc_fight_results.csv": "c6c09dc847d34088dfad8d764be534463b1cd25bfacdf1a7841b40a7613befba",
+    "ufc_event_details.csv": "26f83e0199b52aaa3c3b2ee2fc48b001c03518d5bbed4cb8b8bb3f59755f5b5e",
+    "ufc_fight_details.csv": "eda451332c47ee59c820008bb67a3d407be3ef12a3b7fbbaf0e4eb3d7394a4a0",
+    "ufc_fight_stats.csv": "78f88dd2fb475884c442d0135ad3d05e4d570caa47c3c2b3ba0205e00c9c7073",
+    "ufc_fighter_tott.csv": "d8d0a75556a86a18b236916fc67bb581385f7c72361ac3e83ade6a121c362fdc"
+  },
+  "oddsHistorySha256": "e05d7f36692d40d5b529f175681ba230a01e6f508b19c96fca74931979f3cb3b",
+  "outputSha256": "24715c8cc14f4800b97e375729f40d58df2f55efbf96cbe62a590a51a0c62bec",
+  "rows": 9050,
+  "decisiveRows": 8892,
+  "columns": 170,
+  "dateRange": [
+    "1993-11-12",
+    "2026-12-12"
+  ],
+  "load": {
+    "results_rows": 9050,
+    "bouts": 9050,
+    "skipped": {},
+    "unresolved_undated_events": [],
+    "max_date": "2026-12-12",
+    "min_date": "1993-11-12"
+  },
+  "profilesMatched": 2766,
+  "fightersTotal": 2796,
+  "ambiguousNames": [
+    "Anthony Figueroa",
+    "Anthony Romero",
+    "Bruno Silva",
+    "Jean Silva",
+    "Joey Gomez",
+    "Michael McDonald",
+    "Mike Davis",
+    "Tony Johnson",
+    "Victor Valenzuela"
+  ],
+  "oddsCoverageSince2010": 0.8875,
+  "oddsSources": {
+    "ufc_master": 6593,
+    "ledger_entry": 244,
+    "ledger_close": 65
+  },
+  "aWinRate": 0.4981
+}
