@@ -17,7 +17,7 @@
 // measured coverage is the freshness signal there instead.
 
 export const SOURCE_MANIFEST = {
-  "manifestGeneratedAt": "2026-12-11T06:57:10Z",
+  "manifestGeneratedAt": "2026-12-15T11:14:41Z",
   "generatorScript": "generate_source_manifest.py",
   "lastGenerationScope": "full",
   "methodologyRef": "research/source_integrity_audit.md",
@@ -25,9 +25,9 @@ export const SOURCE_MANIFEST = {
     "fightHistory": {
       "file": "src/fightHistory.js",
       "feedsV2": true,
-      "generatedAt": "2026-12-09",
-      "maxObservedEventDate": "2026-12-05",
-      "contentHash": "4d78f30b1e6145e79de61c82ead2449564f9e9a650b3387cfe8c49d072d50ffe",
+      "generatedAt": "2026-12-11",
+      "maxObservedEventDate": "2026-12-12",
+      "contentHash": "5fcf258d476460952bb3e59c3affeaaa157de553e69721db9f4863f13fcd22ff",
       "sourceInputs": [
         "ufc_fight_results.csv",
         "ufc_event_details.csv",
@@ -39,16 +39,16 @@ export const SOURCE_MANIFEST = {
         "ufc_fight_details.csv",
         "ufc_fight_stats.csv"
       ],
-      "generatorVersion": "update_fighters.py @ d2dc40092060e6200a3370ae70bef26e4ae0f7de",
-      "verificationMethod": "Parsed DATE column of ufc_event_details.csv directly (800 rows); maximum event date found = 2026-12-05. Cross-checked ufc_fight_results.csv, ufc_fight_details.csv, ufc_fight_stats.csv for window-period event names: FOUND (see manual audit). This value is NOT derived from any file mtime, git commit date, or in-file header comment -- see research/source_integrity_audit.md for the original manual methodology this script automates."
+      "generatorVersion": "update_fighters.py @ 4994f72ab54f356e2fa80c8ca68b23402bc0f97a",
+      "verificationMethod": "Parsed DATE column of ufc_event_details.csv directly (801 rows); maximum event date found = 2026-12-12. Cross-checked ufc_fight_results.csv, ufc_fight_details.csv, ufc_fight_stats.csv for window-period event names: FOUND (see manual audit). This value is NOT derived from any file mtime, git commit date, or in-file header comment -- see research/source_integrity_audit.md for the original manual methodology this script automates."
     },
     "fightersDataAggregates": {
       "file": "src/fightersData.js",
       "feedsV2": true,
       "note": "Feeds ASL/ASP/ATL/ATP/ASA (sig_str_landed, sig_str_accuracy, sub_attempts, td_landed, td_accuracy) and TR (rounds) -- the highest-weight non-ELO v2 features.",
-      "generatedAt": "2026-12-09",
-      "maxObservedEventDate": "2026-12-05",
-      "contentHash": "030bd2dbb1ac4a10e13340629990034e8ccfc71766d031ab9f35a1203c1de7a9",
+      "generatedAt": "2026-12-11",
+      "maxObservedEventDate": "2026-12-12",
+      "contentHash": "cf3aa499d742c578011f4b8d8b83cd6d4334ef8c26d7f8eef012e7d68c936f7e",
       "sourceInputs": [
         "ufc_fight_results.csv",
         "ufc_event_details.csv",
@@ -61,15 +61,15 @@ export const SOURCE_MANIFEST = {
         "ufc_fight_details.csv",
         "ufc_fight_stats.csv"
       ],
-      "generatorVersion": "update_fighters.py @ d2dc40092060e6200a3370ae70bef26e4ae0f7de",
-      "verificationMethod": "Parsed DATE column of ufc_event_details.csv directly (800 rows); maximum event date found = 2026-12-05. Cross-checked ufc_fight_results.csv, ufc_fight_details.csv, ufc_fight_stats.csv for window-period event names: FOUND (see manual audit). This value is NOT derived from any file mtime, git commit date, or in-file header comment -- see research/source_integrity_audit.md for the original manual methodology this script automates."
+      "generatorVersion": "update_fighters.py @ 4994f72ab54f356e2fa80c8ca68b23402bc0f97a",
+      "verificationMethod": "Parsed DATE column of ufc_event_details.csv directly (801 rows); maximum event date found = 2026-12-12. Cross-checked ufc_fight_results.csv, ufc_fight_details.csv, ufc_fight_stats.csv for window-period event names: FOUND (see manual audit). This value is NOT derived from any file mtime, git commit date, or in-file header comment -- see research/source_integrity_audit.md for the original manual methodology this script automates."
     },
     "elo": {
       "file": "src/eloModule.js",
       "feedsV2": true,
-      "generatedAt": "2026-12-09",
-      "maxObservedEventDate": "2026-12-05",
-      "contentHash": "63b9b8e079b865b6c25781eca4538196ef91c7d21c42ace224d451fcccdbcb13",
+      "generatedAt": "2026-12-11",
+      "maxObservedEventDate": "2026-12-12",
+      "contentHash": "7616b0a912040595d4bcf61d433948c9e76affb92aa30f7a9244764d01e1aa35",
       "sourceInputs": [
         "ufc_fight_results.csv",
         "ufc_event_details.csv"
@@ -78,14 +78,14 @@ export const SOURCE_MANIFEST = {
         "ufc_fight_results.csv",
         "ufc_event_details.csv"
       ],
-      "generatorVersion": "regen_elo.py @ d2dc40092060e6200a3370ae70bef26e4ae0f7de",
-      "verificationMethod": "Parsed DATE column of ufc_event_details.csv directly (800 rows); maximum event date found = 2026-12-05. Cross-checked ufc_fight_results.csv, ufc_fight_details.csv, ufc_fight_stats.csv for window-period event names: FOUND (see manual audit). This value is NOT derived from any file mtime, git commit date, or in-file header comment -- see research/source_integrity_audit.md for the original manual methodology this script automates. NOTE: eloModule.js's own header comment claims coverage \"through Jul 2026\" -- this is misleading relative to the verified underlying data and should not be trusted; regen_elo.py reads only ufc_fight_results.csv + ufc_event_details.csv. Unlike ELO, the fighter aggregate updater also requires ufc_fight_details.csv and ufc_fight_stats.csv."
+      "generatorVersion": "regen_elo.py @ 4994f72ab54f356e2fa80c8ca68b23402bc0f97a",
+      "verificationMethod": "Parsed DATE column of ufc_event_details.csv directly (801 rows); maximum event date found = 2026-12-12. Cross-checked ufc_fight_results.csv, ufc_fight_details.csv, ufc_fight_stats.csv for window-period event names: FOUND (see manual audit). This value is NOT derived from any file mtime, git commit date, or in-file header comment -- see research/source_integrity_audit.md for the original manual methodology this script automates. NOTE: eloModule.js's own header comment claims coverage \"through Jul 2026\" -- this is misleading relative to the verified underlying data and should not be trusted; regen_elo.py reads only ufc_fight_results.csv + ufc_event_details.csv. Unlike ELO, the fighter aggregate updater also requires ufc_fight_details.csv and ufc_fight_stats.csv."
     },
     "cardio": {
       "file": "src/cardioModule.js",
       "feedsV2": false,
       "note": "Does not feed MODEL_V2 (no path into computeLogisticProb's 16 features, confirmed in research/source_integrity_audit.md). Tracked here for future model versions that might use it.",
-      "generatedAt": "2026-12-09",
+      "generatedAt": "2026-12-11",
       "maxObservedEventDate": null,
       "contentHash": "7025f1f440bbf01c15731cc40e65521e50635902ee482536cd07a412738b788c",
       "generatorVersion": "unavailable -- no cardio-generation script found in repo",
@@ -95,7 +95,7 @@ export const SOURCE_MANIFEST = {
       "file": "src/rankHistory.js",
       "feedsV2": false,
       "note": "Does not feed MODEL_V2 (no path into computeLogisticProb's 16 features, confirmed in research/source_integrity_audit.md). Tracked here for future model versions that might use it.",
-      "generatedAt": "2026-12-09",
+      "generatedAt": "2026-12-11",
       "maxObservedEventDate": "2026-03-12",
       "contentHash": "9a706f356ef41fa68b605dd9c52740dd370eda014dfb747b0cb8bdc6313ba244",
       "generatorVersion": "regen_rankhistory.py (untracked in git -- present on disk, no commit history, no recoverable version)",
@@ -105,11 +105,11 @@ export const SOURCE_MANIFEST = {
       "file": "src/fighterBirthdates.js",
       "feedsV2": true,
       "note": "Canonical fighter name -> date of birth. Feeds the v2 'younger' feature and the v1 age differential/age-decay penalty via src/domain/age, which derives every age from DOB -- at app load for the roster, and at the bout date for a prediction. The integer AGE values in fightersData.js are now used only where no birth date exists here.",
-      "generatedAt": "2026-12-09",
+      "generatedAt": "2026-12-11",
       "maxObservedEventDate": null,
-      "contentHash": "3711ffe50eeba465c9922042361f15bf260dffb4b84554a44f0124f7fe8748e2",
-      "generatorVersion": "scripts/generate-fighter-birthdates.mjs @ d2dc40092060e6200a3370ae70bef26e4ae0f7de",
-      "verificationMethod": "Recomputed the join from source while writing this manifest: read 2267 rows from fighters.json, of which 2207 carry a dob matching ^\\d{4}-\\d{2}-\\d{2}$; applied 1 name_aliases.json rewrites; filled 267 further names from fighter_profiles.json (ufcstats tale of the tape, never overriding fighters.json); produced 2474 canonical names, and the shipped artifact contains 2474 entries. The generator raises on any canonical name that would receive two DIFFERENT birth dates, so a silent bad join cannot ship. Keys are sorted by UTF-16 code point (not localeCompare), making regeneration byte-identical across machines and ICU builds; the scheduled workflow enforces this with a --check re-run. maxObservedEventDate is null by nature, not by omission: this artifact holds birth dates, which are not event-scoped, so there is no event date it could be current or stale relative to. Its freshness question is coverage, which is the measured count above."
+      "contentHash": "f3d22691e1337351f5f8d9b55b8476f3cf6af51cefed6192b36703380bc8bb94",
+      "generatorVersion": "scripts/generate-fighter-birthdates.mjs @ 4994f72ab54f356e2fa80c8ca68b23402bc0f97a",
+      "verificationMethod": "Recomputed the join from source while writing this manifest: read 2267 rows from fighters.json, of which 2207 carry a dob matching ^\\d{4}-\\d{2}-\\d{2}$; applied 1 name_aliases.json rewrites; filled 269 further names from fighter_profiles.json (ufcstats tale of the tape, never overriding fighters.json); produced 2476 canonical names, and the shipped artifact contains 2476 entries. The generator raises on any canonical name that would receive two DIFFERENT birth dates, so a silent bad join cannot ship. Keys are sorted by UTF-16 code point (not localeCompare), making regeneration byte-identical across machines and ICU builds; the scheduled workflow enforces this with a --check re-run. maxObservedEventDate is null by nature, not by omission: this artifact holds birth dates, which are not event-scoped, so there is no event date it could be current or stale relative to. Its freshness question is coverage, which is the measured count above."
     },
     "rankings": {
       "file": "src/rankingsData.js",
@@ -139,7 +139,7 @@ export const SOURCE_MANIFEST = {
         "2026-12-05-meta.json",
         "2026-12-08-media.json"
       ],
-      "generatorVersion": "scripts/update_rankings.py @ d2dc40092060e6200a3370ae70bef26e4ae0f7de",
+      "generatorVersion": "scripts/update_rankings.py @ 4994f72ab54f356e2fa80c8ca68b23402bc0f97a",
       "verificationMethod": "Read directly from the generated artifacts and the committed history cache, all produced by scripts/update_rankings.py and regenerating byte-identically from the same inputs. upstreamContentSha256 is the SHA-256 of the Kaggle CSV the cache was built from. No git commit date, file mtime, or header comment is consulted, and a missing artifact, cache or snapshot set is a hard failure rather than a silent fallback."
     },
     "rankingsHistory": {
@@ -154,7 +154,7 @@ export const SOURCE_MANIFEST = {
       "upstreamContentSha256": "2d27b34e64372520e9170cc30f1d1c59e795d046b6726de89db95b9535db9858",
       "upstreamVersion": 49,
       "historyUsedThrough": "2026-06-18",
-      "generatorVersion": "scripts/update_rankings.py @ d2dc40092060e6200a3370ae70bef26e4ae0f7de",
+      "generatorVersion": "scripts/update_rankings.py @ 4994f72ab54f356e2fa80c8ca68b23402bc0f97a",
       "verificationMethod": "Read directly from the generated artifacts and the committed history cache, all produced by scripts/update_rankings.py and regenerating byte-identically from the same inputs. upstreamContentSha256 is the SHA-256 of the Kaggle CSV the cache was built from. No git commit date, file mtime, or header comment is consulted, and a missing artifact, cache or snapshot set is a hard failure rather than a silent fallback."
     }
   }

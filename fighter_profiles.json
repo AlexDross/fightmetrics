@@ -3111,6 +3111,14 @@
     "url": "http://ufcstats.com/fighter-details/fd406a32a6fb3a29",
     "wlb": 155
   },
+  "Chris Ewert": {
+    "dob": "1993-09-06",
+    "ht": 72.0,
+    "rh": 75.0,
+    "st": "Orthodox",
+    "url": "http://ufcstats.com/fighter-details/54c2576b7f2f1f57",
+    "wlb": 185
+  },
   "Chris Fishgold": {
     "dob": "1992-06-06",
     "ht": 68.0,
@@ -13743,6 +13751,14 @@
     "url": "http://ufcstats.com/fighter-details/32feae6d9a1e5047",
     "wlb": 135
   },
+  "Quentin Pasley": {
+    "dob": null,
+    "ht": null,
+    "rh": null,
+    "st": null,
+    "url": "http://ufcstats.com/fighter-details/15b1f83a90302adf",
+    "wlb": 205
+  },
   "Quillan Salkilld": {
     "dob": "1999-12-28",
     "ht": 72.0,
@@ -14678,6 +14694,14 @@
     "st": "Orthodox",
     "url": "http://ufcstats.com/fighter-details/37c5366d18ed6c05",
     "wlb": 155
+  },
+  "Roque Conceicao": {
+    "dob": "1999-10-27",
+    "ht": null,
+    "rh": null,
+    "st": "Orthodox",
+    "url": "http://ufcstats.com/fighter-details/b4ebc1539a08054b",
+    "wlb": 125
   },
   "Roque Martinez": {
     "dob": "1986-03-04",
