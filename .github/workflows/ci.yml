@@ -55,6 +55,14 @@ jobs:
       - name: Correction-5 identity invariants
         run: python test_correction5_identity.py
 
+      # Point-in-time training dataset: leak (perturbation) and integrity tests
+      # on a synthetic feed. Reads nothing from the network.
+      - name: Install modeling dependencies
+        run: pip install -r requirements-modeling.txt
+
+      - name: Point-in-time dataset tests
+        run: python -m unittest discover -s modeling/tests -v
+
       - name: Run Vitest
         run: npm test
 
