@@ -1,7 +1,7 @@
 {
-  "builderVersion": "pit_dataset_v1",
-  "generatorCommit": "b35ac918cf6b0bb8417050e5b3ec3a014df30b63",
-  "builtAt": "2026-12-15T16:33:19+00:00",
+  "builderVersion": "pit_dataset_v2",
+  "generatorCommit": "c283003148c08529bc822c089754762c280ab4cc",
+  "builtAt": "2026-12-15T21:16:24+00:00",
   "sources": {
     "ufc_fight_results.csv": "c6c09dc847d34088dfad8d764be534463b1cd25bfacdf1a7841b40a7613befba",
     "ufc_event_details.csv": "26f83e0199b52aaa3c3b2ee2fc48b001c03518d5bbed4cb8b8bb3f59755f5b5e",
@@ -10,10 +10,10 @@
     "ufc_fighter_tott.csv": "d8d0a75556a86a18b236916fc67bb581385f7c72361ac3e83ade6a121c362fdc"
   },
   "oddsHistorySha256": "e05d7f36692d40d5b529f175681ba230a01e6f508b19c96fca74931979f3cb3b",
-  "outputSha256": "24715c8cc14f4800b97e375729f40d58df2f55efbf96cbe62a590a51a0c62bec",
+  "outputSha256": "c76d40c33258746578bb26c1666ccbd1fdc57ce668201ec8950f94cb3350a18b",
   "rows": 9050,
   "decisiveRows": 8892,
-  "columns": 170,
+  "columns": 176,
   "dateRange": [
     "1993-11-12",
     "2026-12-12"

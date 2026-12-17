@@ -1,0 +1,651 @@
+{
+ "artifacts": {
+  "gbdt": {
+   "features": [
+    {
+     "base": "age",
+     "clip": 3.0,
+     "fill": 0.0,
+     "name": "age_diff",
+     "scale": 4.7
+    },
+    {
+     "base": "days_since_last",
+     "clip": 3.0,
+     "fill": 180.0,
+     "name": "layoff_diff",
+     "scale": 210.0
+    },
+    {
+     "base": "days_since_first",
+     "fill": 0.0,
+     "name": "tenure_diff",
+     "scale": 1.3,
+     "transform": "log1p"
+    },
+    {
+     "base": "reach_in",
+     "fill": 0.0,
+     "name": "reach_diff",
+     "scale": 3.6
+    },
+    {
+     "base": "str_diff_pm",
+     "clip": 3.0,
+     "fill": 0.0,
+     "name": "str_diff",
+     "scale": 1.8,
+     "shrink": {
+      "k": 45.0,
+      "prior": 0.0,
+      "weight_base": "minutes"
+     }
+    },
+    {
+     "base": "sig_def",
+     "clip": 3.0,
+     "fill": 0.55,
+     "name": "sig_def_diff",
+     "scale": 0.06,
+     "shrink": {
+      "k": 30.0,
+      "prior": 0.55,
+      "weight_base": "minutes"
+     }
+    },
+    {
+     "base": "td_per15",
+     "fill": 0.0,
+     "name": "td_diff",
+     "scale": 0.6,
+     "transform": "log1p"
+    },
+    {
+     "base": "ufc_fights",
+     "center": 0.0,
+     "name": "fights_diff",
+     "scale": 0.9,
+     "transform": "log1p"
+    },
+    {
+     "base": "elo_basic",
+     "clip": 4.0,
+     "fill": 1500.0,
+     "name": "elo_diff",
+     "scale": 85.0
+    }
+   ],
+   "gbdt": {
+    "base_margin": 0.0,
+    "trees": [
+     [
+      {
+       "f": 0,
+       "l": 1,
+       "r": 2,
+       "t": -0.4
+      },
+      {
+       "v": 0.21
+      },
+      {
+       "f": 4,
+       "l": 3,
+       "r": 4,
+       "t": 0.15
+      },
+      {
+       "v": -0.08
+      },
+      {
+       "v": -0.02
+      }
+     ],
+     [
+      {
+       "f": 8,
+       "l": 1,
+       "r": 2,
+       "t": 0.0
+      },
+      {
+       "v": -0.06
+      },
+      {
+       "v": 0.07
+      }
+     ],
+     [
+      {
+       "f": 1,
+       "l": 1,
+       "r": 2,
+       "t": 1.2
+      },
+      {
+       "f": 6,
+       "l": 3,
+       "r": 4,
+       "t": -0.3
+      },
+      {
+       "v": -0.04
+      },
+      {
+       "v": -0.03
+      },
+      {
+       "v": 0.025
+      }
+     ]
+    ]
+   },
+   "hash": "ebccdfd10e7fbfb6d7051abb4c0c3199dcd7c8d5ca2eeee0363da1f59df98954",
+   "kind": "gbdt",
+   "schema": "fm-model-artifact/1",
+   "version": "parity_gbdt"
+  },
+  "logistic": {
+   "calibration": {
+    "a": 0.93,
+    "type": "logit_scale"
+   },
+   "features": [
+    {
+     "base": "age",
+     "clip": 3.0,
+     "fill": 0.0,
+     "name": "age_diff",
+     "scale": 4.7
+    },
+    {
+     "base": "days_since_last",
+     "clip": 3.0,
+     "fill": 180.0,
+     "name": "layoff_diff",
+     "scale": 210.0
+    },
+    {
+     "base": "days_since_first",
+     "fill": 0.0,
+     "name": "tenure_diff",
+     "scale": 1.3,
+     "transform": "log1p"
+    },
+    {
+     "base": "reach_in",
+     "fill": 0.0,
+     "name": "reach_diff",
+     "scale": 3.6
+    },
+    {
+     "base": "str_diff_pm",
+     "clip": 3.0,
+     "fill": 0.0,
+     "name": "str_diff",
+     "scale": 1.8,
+     "shrink": {
+      "k": 45.0,
+      "prior": 0.0,
+      "weight_base": "minutes"
+     }
+    },
+    {
+     "base": "sig_def",
+     "clip": 3.0,
+     "fill": 0.55,
+     "name": "sig_def_diff",
+     "scale": 0.06,
+     "shrink": {
+      "k": 30.0,
+      "prior": 0.55,
+      "weight_base": "minutes"
+     }
+    },
+    {
+     "base": "td_per15",
+     "fill": 0.0,
+     "name": "td_diff",
+     "scale": 0.6,
+     "transform": "log1p"
+    },
+    {
+     "base": "ufc_fights",
+     "center": 0.0,
+     "name": "fights_diff",
+     "scale": 0.9,
+     "transform": "log1p"
+    },
+    {
+     "base": "elo_basic",
+     "clip": 4.0,
+     "fill": 1500.0,
+     "name": "elo_diff",
+     "scale": 85.0
+    }
+   ],
+   "hash": "36d4a3be98a1d79e593ed0d5566b72c97637f43f22674f14c5b310c17e0c7a1b",
+   "kind": "logistic",
+   "logistic": {
+    "coef": [
+     -0.31,
+     -0.05,
+     0.12,
+     0.07,
+     0.21,
+     0.09,
+     0.11,
+     0.04,
+     0.17
+    ],
+    "intercept": 0.0
+   },
+   "market": {
+    "w_market": 1.08,
+    "w_model": 0.11
+   },
+   "schema": "fm-model-artifact/1",
+   "version": "parity_logistic"
+  }
+ },
+ "cases": [
+  {
+   "a": "veteran",
+   "artifact": "logistic",
+   "b": "prospect",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": [
+     -0.7674720025630942,
+     -0.02023809523809524,
+     0.20142738010280622,
+     0.058333333333333334,
+     0.010111878467233574,
+     -0.02300170422105957,
+     -0.08100267125115723,
+     0.08431644377270583,
+     0.16259999999999994
+    ],
+    "features": [
+     2.475716137300304,
+     0.40476190476190477,
+     1.6785615008567185,
+     0.8333333333333333,
+     0.04815180222492178,
+     -0.25557449134510635,
+     -0.7363879204650657,
+     2.107911094317646,
+     0.9564705882352936
+    ],
+    "pA": 0.413702394851318,
+    "pAMarket": 0.6093884494799948
+   },
+   "marketPA": 0.61
+  },
+  {
+   "a": "prospect",
+   "artifact": "logistic",
+   "b": "veteran",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": [
+     0.7674720025630942,
+     0.02023809523809524,
+     -0.20142738010280622,
+     -0.058333333333333334,
+     -0.010111878467233574,
+     0.02300170422105957,
+     0.08100267125115723,
+     -0.08431644377270583,
+     -0.16259999999999994
+    ],
+    "features": [
+     -2.475716137300304,
+     -0.40476190476190477,
+     -1.6785615008567185,
+     -0.8333333333333333,
+     -0.04815180222492178,
+     0.25557449134510635,
+     0.7363879204650657,
+     -2.107911094317646,
+     -0.9564705882352936
+    ],
+    "pA": 0.586297605148682,
+    "pAMarket": 0.39061155052000535
+   },
+   "marketPA": 0.39
+  },
+  {
+   "a": "no_stats",
+   "artifact": "logistic",
+   "b": "debut",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": [
+     0.9299999999999999,
+     -0.13238095238095238,
+     0.6655458118311496,
+     -1.4777777777777779,
+     0.0,
+     0.0,
+     0.0,
+     0.06161308271643958,
+     0.0
+    ],
+    "features": [
+     -3.0,
+     2.6476190476190475,
+     5.5462150985929135,
+     -21.11111111111111,
+     0.0,
+     0.0,
+     0.0,
+     1.5403270679109895,
+     0.0
+    ],
+    "pA": 0.5109257987270632,
+    "pAMarket": null
+   },
+   "marketPA": null
+  },
+  {
+   "a": "layoff",
+   "artifact": "logistic",
+   "b": "veteran",
+   "eventDate": "2027-03-07",
+   "expected": {
+    "contributions": [
+     0.18473502555812826,
+     -0.15000000000000002,
+     -0.017011272393819717,
+     0.10694444444444445,
+     -0.18277879439501904,
+     -0.11352526926263451,
+     -0.18209615838521861,
+     -0.022703361056266243,
+     -0.2867999999999997
+    ],
+    "features": [
+     -0.5959194372842848,
+     3.0,
+     -0.141760603281831,
+     1.5277777777777777,
+     -0.8703752114048526,
+     -1.261391880695939,
+     -1.6554196216838055,
+     -0.5675840264066561,
+     -1.6870588235294102
+    ],
+    "pA": 0.35050756281948864,
+    "pAMarket": 0.2520200514100474
+   },
+   "marketPA": 0.28
+  },
+  {
+   "a": "debut",
+   "artifact": "logistic",
+   "b": "layoff",
+   "eventDate": "2028-02-29",
+   "expected": {
+    "contributions": [
+     0.6975869049179372,
+     0.15000000000000002,
+     -0.7730712132771107,
+     -0.06805555555555556,
+     0.07504504504504504,
+     0.07411764705882357,
+     0.0,
+     -0.11044029554613335,
+     0.06219999999999982
+    ],
+    "features": [
+     -2.250280338444959,
+     -3.0,
+     -6.442260110642589,
+     -0.9722222222222222,
+     0.35735735735735735,
+     0.8235294117647063,
+     0.0,
+     -2.7610073886533337,
+     0.3658823529411754
+    ],
+    "pA": 0.5249457099694892,
+    "pAMarket": 0.5027462806550363
+   },
+   "marketPA": 0.5
+  },
+  {
+   "a": "veteran",
+   "artifact": "logistic",
+   "b": "veteran",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": [
+     -0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "features": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pA": 0.5,
+    "pAMarket": 0.5
+   },
+   "marketPA": 0.5
+  },
+  {
+   "a": "veteran",
+   "artifact": "gbdt",
+   "b": "prospect",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": null,
+    "features": [
+     2.475716137300304,
+     0.40476190476190477,
+     1.6785615008567185,
+     0.8333333333333333,
+     0.04815180222492178,
+     -0.25557449134510635,
+     -0.7363879204650657,
+     2.107911094317646,
+     0.9564705882352936
+    ],
+    "pA": 0.47318132294147786,
+    "pAMarket": null
+   },
+   "marketPA": 0.61
+  },
+  {
+   "a": "prospect",
+   "artifact": "gbdt",
+   "b": "veteran",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": null,
+    "features": [
+     -2.475716137300304,
+     -0.40476190476190477,
+     -1.6785615008567185,
+     -0.8333333333333333,
+     -0.04815180222492178,
+     0.25557449134510635,
+     0.7363879204650657,
+     -2.107911094317646,
+     -0.9564705882352936
+    ],
+    "pA": 0.5268186770585221,
+    "pAMarket": null
+   },
+   "marketPA": 0.39
+  },
+  {
+   "a": "no_stats",
+   "artifact": "gbdt",
+   "b": "debut",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": null,
+    "features": [
+     -3.0,
+     2.6476190476190475,
+     5.5462150985929135,
+     -21.11111111111111,
+     0.0,
+     0.0,
+     0.0,
+     1.5403270679109895,
+     0.0
+    ],
+    "pA": 0.5279818597890555,
+    "pAMarket": null
+   },
+   "marketPA": null
+  },
+  {
+   "a": "layoff",
+   "artifact": "gbdt",
+   "b": "veteran",
+   "eventDate": "2027-03-07",
+   "expected": {
+    "contributions": null,
+    "features": [
+     -0.5959194372842848,
+     3.0,
+     -0.141760603281831,
+     1.5277777777777777,
+     -0.8703752114048526,
+     -1.261391880695939,
+     -1.6554196216838055,
+     -0.5675840264066561,
+     -1.6870588235294102
+    ],
+    "pA": 0.5043655442330293,
+    "pAMarket": null
+   },
+   "marketPA": 0.28
+  },
+  {
+   "a": "debut",
+   "artifact": "gbdt",
+   "b": "layoff",
+   "eventDate": "2028-02-29",
+   "expected": {
+    "contributions": null,
+    "features": [
+     -2.250280338444959,
+     -3.0,
+     -6.442260110642589,
+     -0.9722222222222222,
+     0.35735735735735735,
+     0.8235294117647063,
+     0.0,
+     -2.7610073886533337,
+     0.3658823529411754
+    ],
+    "pA": 0.5602716217080648,
+    "pAMarket": null
+   },
+   "marketPA": 0.5
+  },
+  {
+   "a": "veteran",
+   "artifact": "gbdt",
+   "b": "veteran",
+   "eventDate": "2027-01-17",
+   "expected": {
+    "contributions": null,
+    "features": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pA": 0.5,
+    "pAMarket": null
+   },
+   "marketPA": 0.5
+  }
+ ],
+ "records": {
+  "debut": {
+   "dob": "2001-07-30",
+   "elo_basic": 1500.0,
+   "first_fight_date": null,
+   "last_fight_date": null,
+   "minutes": 0.0,
+   "reach_in": 76.0,
+   "sig_def": null,
+   "str_diff_pm": null,
+   "td_per15": null,
+   "ufc_fights": 0
+  },
+  "layoff": {
+   "dob": "1991-01-01",
+   "elo_basic": 1468.9,
+   "first_fight_date": "2016-04-16",
+   "last_fight_date": "2023-02-18",
+   "minutes": 140.0,
+   "reach_in": 79.5,
+   "sig_def": 0.49,
+   "str_diff_pm": -0.85,
+   "td_per15": 0.0,
+   "ufc_fights": 11
+  },
+  "no_stats": {
+   "dob": null,
+   "elo_basic": null,
+   "first_fight_date": "2023-05-06",
+   "last_fight_date": "2025-01-11",
+   "minutes": 0.0,
+   "reach_in": null,
+   "sig_def": null,
+   "str_diff_pm": null,
+   "td_per15": null,
+   "ufc_fights": 3
+  },
+  "prospect": {
+   "dob": "1999-11-02",
+   "elo_basic": 1531.0,
+   "first_fight_date": "2025-08-02",
+   "last_fight_date": "2026-09-13",
+   "minutes": 18.25,
+   "reach_in": 71.0,
+   "sig_def": 0.66,
+   "str_diff_pm": 2.9,
+   "td_per15": 3.2,
+   "ufc_fights": 2
+  },
+  "veteran": {
+   "dob": "1988-03-14",
+   "elo_basic": 1612.3,
+   "first_fight_date": "2014-02-01",
+   "last_fight_date": "2026-06-20",
+   "minutes": 211.4,
+   "reach_in": 74.0,
+   "sig_def": 0.58,
+   "str_diff_pm": 1.12,
+   "td_per15": 1.7,
+   "ufc_fights": 19
+  }
+ }
+}
