@@ -44,7 +44,7 @@ from fight_event_dates import (  # noqa: E402
 )
 from fighter_profiles import read_tott_csv  # noqa: E402
 
-BUILDER_VERSION = "pit_dataset_v1"
+BUILDER_VERSION = "pit_dataset_v2"
 
 # Recency half-life for the *_rw features, in days.
 RECENCY_HALF_LIFE_DAYS = 730.0
@@ -307,8 +307,14 @@ def fighter_features(history, bout_date, profile, elo):
     f["days_since_last"] = _days(history[-1]["date"], bout_date) if n else math.nan
     f["days_since_first"] = _days(history[0]["date"], bout_date) if n else math.nan
 
-    # Physical / age.
+    # Date anchors: the runtime recomputes age / layoff at the event date from
+    # these, so training rows and live predictions share one formula.
     dob = (profile or {}).get("dob")
+    f["dob"] = dob
+    f["last_fight_date"] = history[-1]["date"] if n else None
+    f["first_fight_date"] = history[0]["date"] if n else None
+
+    # Physical / age.
     f["age"] = _days(dob, bout_date) / 365.25 if dob else math.nan
     f["height_in"] = (profile or {}).get("ht") or math.nan
     f["reach_in"] = (profile or {}).get("rh") or math.nan
@@ -396,19 +402,79 @@ def _elo_update(ra, rb, score_a):
     return ra + ELO_K * (score_a - ea), rb + ELO_K * ((1 - score_a) - (1 - ea))
 
 
+def _result_for(b, name, other):
+    if b.winner == name:
+        return "W"
+    if b.winner == other:
+        return "L"
+    return "D" if b.outcome == "D/D" else "NC"
+
+
+def _orient(b):
+    flip = stable_flip(b.fight_id)
+    if flip:
+        return b.name_2, b.name_1, b.stats_2, b.stats_1
+    return b.name_1, b.name_2, b.stats_1, b.stats_2
+
+
+def _fold_day(bout_date, pending, histories, elos):
+    """Fold one date's results into fighter state. Called only AFTER every
+    feature for that date has been computed."""
+    snapshot = {n: (len(histories[n]), elos[n]) for _, a, bb, _, _ in pending for n in (a, bb)}
+    for b, a, bb, sa, sb in pending:
+        res_a = _result_for(b, a, bb)
+        res_b = {"W": "L", "L": "W"}.get(res_a, res_a)
+        dur = b.duration_secs or 0
+        both = sa is not None and sb is not None
+        for name, opp_name, res, st, ost in ((a, bb, res_a, sa, sb), (bb, a, res_b, sb, sa)):
+            oh = histories[opp_name][: snapshot[opp_name][0]]
+            o_dec = [h for h in oh if h["result"] in ("W", "L")]
+            histories[name].append({
+                "date": bout_date, "result": res, "method": b.method,
+                "finish_round": b.finish_round, "duration": dur,
+                "scheduled_rounds": b.scheduled_rounds, "is_title": b.is_title,
+                "stats": st if both else None,
+                "opp_stats": ost if both else None,
+                "opp_pre_win_pct": (sum(h["result"] == "W" for h in o_dec) / len(o_dec)) if o_dec else math.nan,
+                "opp_pre_elo": snapshot[opp_name][1],
+            })
+        if res_a in ("W", "L", "D"):
+            score = {"W": 1.0, "L": 0.0, "D": 0.5}[res_a]
+            elos[a], elos[bb] = _elo_update(snapshot[a][1], snapshot[bb][1], score)
+
+
+def replay(bouts, on_day=None, until=None):
+    """Walk bouts in date order. `on_day(date, day_rows, histories, elos)` sees
+    PRE-date state for each date; results are folded afterwards. Stops before
+    any bout on or after `until` (YYYY-MM-DD). Returns (histories, elos)."""
+    histories = defaultdict(list)
+    elos = defaultdict(lambda: ELO_BASE)
+    for bout_date, day in bouts.groupby("date", sort=True):
+        if until is not None and bout_date >= until:
+            break
+        if on_day is not None:
+            on_day(bout_date, day, histories, elos)
+        pending = [(b, *_orient(b)) for b in day.itertuples(index=False)]
+        _fold_day(bout_date, pending, histories, elos)
+    return histories, elos
+
+
+def snapshot_features(histories, elos, profiles, names, as_of):
+    """Each fighter's pre-fight features for a hypothetical bout on `as_of`.
+    Uses the SAME fighter_features as the training rows."""
+    return {n: fighter_features(histories.get(n, []), as_of, profiles.get(n), elos.get(n, ELO_BASE))
+            for n in names}
+
+
 def build_dataset(bouts, profiles, ambiguous_names=()):
     """One row per bout; all a_*/b_* features from fights on earlier dates only."""
     ambiguous = set(ambiguous_names)
-    histories = defaultdict(list)
-    elos = defaultdict(lambda: ELO_BASE)
     out = []
-    for bout_date, day in bouts.groupby("date", sort=True):
-        # 1) features for every bout on this date from PRE-date state only
-        pending = []
+
+    def on_day(bout_date, day, histories, elos):
         for b in day.itertuples(index=False):
-            flip = stable_flip(b.fight_id)
-            a, bb = (b.name_2, b.name_1) if flip else (b.name_1, b.name_2)
-            sa, sb = (b.stats_2, b.stats_1) if flip else (b.stats_1, b.stats_2)
+            a, bb, sa, sb = _orient(b)
+            res = _result_for(b, a, bb)
             row = {
                 "fight_id": b.fight_id, "date": bout_date, "event": b.event,
                 "division": b.division, "weightclass_raw": b.weightclass_raw,
@@ -416,8 +482,8 @@ def build_dataset(bouts, profiles, ambiguous_names=()):
                 "is_tournament_event": b.is_tournament_event,
                 "scheduled_rounds": b.scheduled_rounds,
                 "a_name": a, "b_name": bb,
-                "result": "W" if b.winner == a else "L" if b.winner == bb else ("D" if b.outcome == "D/D" else "NC"),
-                "a_win": 1 if b.winner == a else 0 if b.winner == bb else math.nan,
+                "result": res,
+                "a_win": 1 if res == "W" else 0 if res == "L" else math.nan,
                 "method": b.method, "finish_round": b.finish_round,
                 "duration_secs": b.duration_secs,
                 "ambiguous_name": int(a in ambiguous or bb in ambiguous),
@@ -428,26 +494,6 @@ def build_dataset(bouts, profiles, ambiguous_names=()):
                 for k, v in feats.items():
                     row[f"{side}_{k}"] = v
             out.append(row)
-            pending.append((b, a, bb, sa, sb))
-        # 2) only now fold this date's results into state
-        snapshot = {n: (len(histories[n]), elos[n]) for _, a, bb, _, _ in pending for n in (a, bb)}
-        for b, a, bb, sa, sb in pending:
-            res_a = "W" if b.winner == a else "L" if b.winner == bb else ("D" if b.outcome == "D/D" else "NC")
-            res_b = {"W": "L", "L": "W"}.get(res_a, res_a)
-            dur = b.duration_secs or 0
-            for name, opp_name, res, st, ost in ((a, bb, res_a, sa, sb), (bb, a, res_b, sb, sa)):
-                oh = histories[opp_name][: snapshot[opp_name][0]]
-                o_dec = [h for h in oh if h["result"] in ("W", "L")]
-                histories[name].append({
-                    "date": bout_date, "result": res, "method": b.method,
-                    "finish_round": b.finish_round, "duration": dur,
-                    "scheduled_rounds": b.scheduled_rounds, "is_title": b.is_title,
-                    "stats": st if (st is not None and ost is not None) else None,
-                    "opp_stats": ost if (st is not None and ost is not None) else None,
-                    "opp_pre_win_pct": (sum(h["result"] == "W" for h in o_dec) / len(o_dec)) if o_dec else math.nan,
-                    "opp_pre_elo": snapshot[opp_name][1],
-                })
-            if res_a in ("W", "L", "D"):
-                score = {"W": 1.0, "L": 0.0, "D": 0.5}[res_a]
-                elos[a], elos[bb] = _elo_update(snapshot[a][1], snapshot[bb][1], score)
+
+    replay(bouts, on_day)
     return pd.DataFrame(out)
